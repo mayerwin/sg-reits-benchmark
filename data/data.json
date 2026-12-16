@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T04:53:53.794Z",
+    "generated_at": "2026-12-16T20:06:05.462Z",
     "master_validated": "2026-10-26",
-    "yahoo_generated_at": "2026-12-16T04:53:52.464Z",
+    "yahoo_generated_at": "2026-12-16T20:06:04.438Z",
     "fx": {
       "SGD": 1,
-      "USD": 1.3014,
-      "EUR": 1.3974,
-      "GBP": 1.6677
+      "USD": 1.3044,
+      "EUR": 1.3912,
+      "GBP": 1.6632
     },
     "facts_groups_present": [
       "reit_facts_group1.json",
@@ -279,7 +279,7 @@
           "c": 2.200000047683716
         }
       ],
-      "quote_time": 1797393570,
+      "quote_time": 1797412323,
       "beta": 0.5,
       "distribution_yield_ttm": 0.054208144796380094,
       "yahoo_dividend_yield": 0.027,
@@ -427,7 +427,7 @@
         "composite": 90
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.464Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.438Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -441,12 +441,12 @@
       "trading_currency": "SGD",
       "alt_counter": null,
       "price": 2.09,
-      "market_cap": 10440299520,
+      "market_cap": 10450313216,
       "fifty_two_week_high": 2.92,
       "fifty_two_week_low": 2.03,
       "fifty_day_avg": 2.1666,
       "two_hundred_day_avg": 2.4014,
-      "shares_outstanding": 4995358809,
+      "shares_outstanding": 5000149821,
       "price_series": [
         {
           "t": 1765846800,
@@ -689,7 +689,7 @@
           "c": 2.049999952316284
         }
       ],
-      "quote_time": 1797393570,
+      "quote_time": 1797411963,
       "beta": 0.539,
       "distribution_yield_ttm": 0.07181818181818182,
       "yahoo_dividend_yield": 0.0715,
@@ -839,7 +839,7 @@
         "composite": 72
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.465Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.439Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -1101,7 +1101,7 @@
           "c": 0.7950000166893005
         }
       ],
-      "quote_time": 1797393598,
+      "quote_time": 1797412286,
       "beta": 0.525,
       "distribution_yield_ttm": 0.07587577639751551,
       "yahoo_dividend_yield": 0.0749,
@@ -1245,7 +1245,7 @@
         "composite": 82
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.465Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.439Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -1258,10 +1258,10 @@
       "ir_url": "https://investor.clct.com.sg/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 0.545,
-      "market_cap": 957646912,
+      "price": 0.53,
+      "market_cap": 931289536,
       "fifty_two_week_high": 0.81,
-      "fifty_two_week_low": 0.535,
+      "fifty_two_week_low": 0.53,
       "fifty_day_avg": 0.5962,
       "two_hundred_day_avg": 0.6372,
       "shares_outstanding": 1757150191,
@@ -1507,9 +1507,9 @@
           "c": 0.5699999928474426
         }
       ],
-      "quote_time": 1797393592,
+      "quote_time": 1797411857,
       "beta": 0.693,
-      "distribution_yield_ttm": 0.08770642201834862,
+      "distribution_yield_ttm": 0.09018867924528302,
       "yahoo_dividend_yield": 0.0883,
       "dpu_ttm_cents": 4.78,
       "dpu_last_period_cents": 2.45,
@@ -1518,8 +1518,8 @@
       "ex_dividend_date": 1786579200,
       "five_year_avg_div_yield": 0.0673,
       "forward_dpu_guidance": "No quantitative DPU guidance. Strategy: expand retail in Tier 1/2 cities, maintain stable business/logistics park occupancy, recycle mature assets, evaluate AEIs/acquisitions, expand RMB debt access. RMB600m FTZ bond due Oct 2026 refinanced at ~2.3%.",
-      "yield_gap_yahoo_vs_manager": 0.0005935779816513831,
-      "forward_yield_run_rate": 0.08990825688073394,
+      "yield_gap_yahoo_vs_manager": -0.0018886792452830203,
+      "forward_yield_run_rate": 0.09245283018867924,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -1539,7 +1539,7 @@
       "property_yield_pct": 4.72,
       "nav_per_unit": 1.04,
       "nav_currency": "SGD",
-      "p_nav": 0.5240384615384616,
+      "p_nav": 0.5096153846153846,
       "p_nav_source": "manager_nav",
       "trailing_pe": null,
       "occupancy_pct": null,
@@ -1644,8 +1644,8 @@
           "max_inputs": 4
         },
         "distribution": {
-          "score": 88,
-          "yieldScore": 80,
+          "score": 75,
+          "yieldScore": 55,
           "sustainScore": 95,
           "n_inputs": 2,
           "max_inputs": 2
@@ -1657,10 +1657,10 @@
           "n_inputs": 1,
           "max_inputs": 2
         },
-        "composite": 74
+        "composite": 70
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.466Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.440Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -1922,7 +1922,7 @@
           "c": 0.8799999952316284
         }
       ],
-      "quote_time": 1797393574,
+      "quote_time": 1797411857,
       "beta": 0.658,
       "distribution_yield_ttm": 0.08926553672316384,
       "yahoo_dividend_yield": 0.0582,
@@ -2075,7 +2075,7 @@
         "composite": 77
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.601Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.545Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -2337,7 +2337,7 @@
           "c": 0.9800000190734863
         }
       ],
-      "quote_time": 1797393567,
+      "quote_time": 1797411857,
       "beta": 0.621,
       "distribution_yield_ttm": 0.07414285714285715,
       "yahoo_dividend_yield": 0.073,
@@ -2491,7 +2491,7 @@
         "composite": 77
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.617Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.565Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -2753,7 +2753,7 @@
           "c": 1.5800000429153442
         }
       ],
-      "quote_time": 1797393570,
+      "quote_time": 1797412517,
       "beta": 0.366,
       "distribution_yield_ttm": 0.0784375,
       "yahoo_dividend_yield": 0.0766,
@@ -2901,7 +2901,7 @@
         "composite": 78
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.620Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.574Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -2914,8 +2914,8 @@
       "ir_url": "https://investor.mapletreepact.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 1.1,
-      "market_cap": 5820589568,
+      "price": 1.09,
+      "market_cap": 5767674880,
       "fifty_two_week_high": 1.49,
       "fifty_two_week_low": 1.07,
       "fifty_day_avg": 1.1392,
@@ -3163,9 +3163,9 @@
           "c": 1.090000033378601
         }
       ],
-      "quote_time": 1797393554,
+      "quote_time": 1797411857,
       "beta": 0.55,
-      "distribution_yield_ttm": 0.07199999999999998,
+      "distribution_yield_ttm": 0.07266055045871558,
       "yahoo_dividend_yield": 0.0714,
       "dpu_ttm_cents": 7.92,
       "dpu_last_period_cents": 1.96,
@@ -3174,8 +3174,8 @@
       "ex_dividend_date": 1793923200,
       "five_year_avg_div_yield": 0.0567,
       "forward_dpu_guidance": "Outlook (30 Jul 2026): geopolitical tension, trade frictions and Middle East-driven energy prices weigh on confidence (overseas markets under greater pressure) and keep the rate outlook uncertain; debt reduction and lower financing costs expected to cushion overseas headwinds this year; VivoCity outperformance continues. No numeric guidance. Moody's Baa2 with NEGATIVE outlook. 2Q FY26/27 results due before market open on 30 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": -0.0005999999999999756,
-      "forward_yield_run_rate": 0.07127272727272727,
+      "yield_gap_yahoo_vs_manager": -0.0012605504587155786,
+      "forward_yield_run_rate": 0.07192660550458715,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 4,
@@ -3195,9 +3195,9 @@
       "property_yield_pct": 4.28,
       "nav_per_unit": 1.73,
       "nav_currency": "SGD",
-      "p_nav": 0.6358381502890174,
+      "p_nav": 0.6300578034682082,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 22,
+      "trailing_pe": 21.800001,
       "occupancy_pct": 84.4,
       "wale_years": 2.3,
       "wale_basis": "GRI",
@@ -3310,7 +3310,7 @@
         "composite": 74
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.639Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.577Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -3323,8 +3323,8 @@
       "ir_url": "https://www.keppelreit.com/en/investor-relations/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 0.8,
-      "market_cap": 3994545920,
+      "price": 0.795,
+      "market_cap": 3969580032,
       "fifty_two_week_high": 1.01,
       "fifty_two_week_low": 0.78,
       "fifty_day_avg": 0.8167,
@@ -3572,9 +3572,9 @@
           "c": 0.7900000214576721
         }
       ],
-      "quote_time": 1797393511,
+      "quote_time": 1797411857,
       "beta": 0.389,
-      "distribution_yield_ttm": 0.064,
+      "distribution_yield_ttm": 0.06440251572327044,
       "yahoo_dividend_yield": 0.0436,
       "dpu_ttm_cents": 5.12,
       "dpu_last_period_cents": 2.61,
@@ -3583,8 +3583,8 @@
       "ex_dividend_date": 1785888000,
       "five_year_avg_div_yield": 0.0558,
       "forward_dpu_guidance": "No numeric DPU guidance. Post-period: KR Ginza II divested (JPY11.52B, completed Aug 2026); T Tower Seoul to be divested at KRW348.8B (7.4% above valuation, 4Q 2026), with up to S$25M of proceeds for unit buybacks after the 3Q update; 20 Oct 2026 proposed acquisition of 51% of Keppel South Central from sponsor Keppel at S$626.2M (4.3% initial yield, +2.01% pro forma DPU accretion, supported by a guaranteed S$2.23M/month income arrangement for up to 5 years as the building was ~60% committed at 15 Oct 2026; IPT requiring EGM in 4Q 2026). 3Q 2026 business update scheduled 28 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": -0.0204,
-      "forward_yield_run_rate": 0.06524999999999999,
+      "yield_gap_yahoo_vs_manager": -0.020802515723270437,
+      "forward_yield_run_rate": 0.06566037735849056,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -3604,9 +3604,9 @@
       "property_yield_pct": 4.1,
       "nav_per_unit": 1.24,
       "nav_currency": "SGD",
-      "p_nav": 0.6451612903225807,
+      "p_nav": 0.6411290322580645,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 7.2727275,
+      "trailing_pe": 7.227273,
       "occupancy_pct": 96,
       "wale_years": 4.5,
       "wale_basis": "by attributable committed gross rent",
@@ -3721,7 +3721,7 @@
         "composite": 82
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.731Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.638Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -3734,8 +3734,8 @@
       "ir_url": "https://www.keppeldcreit.com/en/investor-relations/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 2.01,
-      "market_cap": 5531924992,
+      "price": 1.99,
+      "market_cap": 5476880896,
       "fifty_two_week_high": 2.42,
       "fifty_two_week_low": 1.95,
       "fifty_day_avg": 2.092,
@@ -3983,9 +3983,9 @@
           "c": 1.9800000190734863
         }
       ],
-      "quote_time": 1797393570,
+      "quote_time": 1797411856,
       "beta": 0.861,
-      "distribution_yield_ttm": 0.05612935323383085,
+      "distribution_yield_ttm": 0.05669346733668342,
       "yahoo_dividend_yield": 0.039100002,
       "dpu_ttm_cents": 11.282,
       "dpu_last_period_cents": 2.857,
@@ -3994,7 +3994,7 @@
       "ex_dividend_date": 1788825600,
       "five_year_avg_div_yield": 0.036000000000000004,
       "forward_dpu_guidance": "No numeric DPU guidance. 3Q 2026 update (23 Oct 2026): 9M 2026 DPU +11.7% YoY; Tokyo DC 4 & 5 acquisition (+2.0% DPU accretion, in-place rents >30% under-rented) completed 1 Oct 2026, partly funded by ~S$625M private placement (~3.4x covered); Gore Hill DC revenue to more than double when new contracts start end-2026; KDC SGP 8 AEI 2H 2027. Watch items: Guangdong DCs master tenant rent uncollected with loss allowances recognised; Cardiff DC vacant since Jun 2026 contract expiry; macro: Middle East energy prices, rates may rise further.",
-      "yield_gap_yahoo_vs_manager": -0.01702935123383085,
+      "yield_gap_yahoo_vs_manager": -0.01759346533668342,
       "forward_yield_run_rate": null,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -4015,9 +4015,9 @@
       "property_yield_pct": 6.65,
       "nav_per_unit": 1.73,
       "nav_currency": "SGD",
-      "p_nav": 1.1618497109826589,
+      "p_nav": 1.1502890173410405,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 11.166666,
+      "trailing_pe": 11.055555,
       "occupancy_pct": 93,
       "wale_years": 4.3,
       "wale_basis": "GRI (by rental income; 6.5y by lettable area); incl. Tokyo DC 4 & 5: 4.8y by rental income, 6.6y by lettable area",
@@ -4138,7 +4138,7 @@
         "composite": 83
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.738Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.664Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -4151,10 +4151,10 @@
       "ir_url": "https://www.koreusreit.com/investor-relations/",
       "trading_currency": "USD",
       "alt_counter": null,
-      "price": 0.132,
-      "market_cap": 137867424,
+      "price": 0.13,
+      "market_cap": 135778528,
       "fifty_two_week_high": 0.26,
-      "fifty_two_week_low": 0.13,
+      "fifty_two_week_low": 0.128,
       "fifty_day_avg": 0.14216,
       "two_hundred_day_avg": 0.171775,
       "shares_outstanding": 1044450254,
@@ -4400,9 +4400,9 @@
           "c": 0.13500000536441803
         }
       ],
-      "quote_time": 1797324751,
+      "quote_time": 1797411582,
       "beta": 1.707,
-      "distribution_yield_ttm": 0.04924242424242425,
+      "distribution_yield_ttm": 0.05,
       "yahoo_dividend_yield": 0.048899997,
       "dpu_ttm_cents": 0.65,
       "dpu_last_period_cents": 0.4,
@@ -4411,9 +4411,9 @@
       "ex_dividend_date": 1785801600,
       "five_year_avg_div_yield": 0.1065,
       "forward_dpu_guidance": "Distribution quantum for 2H 2026 (1 Jul - 31 Dec 2026) expected to remain consistent with 1H 2026 (0.40 US cents), subject to market/financing conditions and interest rates; Manager anticipates progressively increasing payout ratio (1H 2026 ~21%) towards a sustainable level. Targets FY2026 year-end occupancy broadly in line with end-2025 (87.2%). Evaluating selective divestments with proceeds possibly applied to debt reduction.",
-      "yield_gap_yahoo_vs_manager": -0.00034242724242424666,
-      "forward_yield_run_rate": 0.06060606060606061,
-      "forward_yield_guidance": 0.030303030303030304,
+      "yield_gap_yahoo_vs_manager": -0.0011000030000000022,
+      "forward_yield_run_rate": 0.061538461538461535,
+      "forward_yield_guidance": 0.030769230769230767,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 0.4,
@@ -4432,7 +4432,7 @@
       "property_yield_pct": 6.27,
       "nav_per_unit": 0.7,
       "nav_currency": "USD",
-      "p_nav": 0.18857142857142858,
+      "p_nav": 0.18571428571428572,
       "p_nav_source": "manager_nav",
       "trailing_pe": null,
       "occupancy_pct": 85.3,
@@ -4553,7 +4553,7 @@
         "composite": 63
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.739Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.666Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -4566,8 +4566,8 @@
       "ir_url": "https://fct.frasersproperty.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 2.08,
-      "market_cap": 4256176640,
+      "price": 2.09,
+      "market_cap": 4276638976,
       "fifty_two_week_high": 2.37,
       "fifty_two_week_low": 2.03,
       "fifty_day_avg": 2.1036,
@@ -4815,9 +4815,9 @@
           "c": 2.059999942779541
         }
       ],
-      "quote_time": 1797393595,
+      "quote_time": 1797411857,
       "beta": 0.318,
-      "distribution_yield_ttm": 0.059375,
+      "distribution_yield_ttm": 0.0590909090909091,
       "yahoo_dividend_yield": 0.0598,
       "dpu_ttm_cents": 12.35,
       "dpu_last_period_cents": 6.214,
@@ -4826,8 +4826,8 @@
       "ex_dividend_date": 1793232000,
       "five_year_avg_div_yield": 0.0535,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": 0.00042500000000000177,
-      "forward_yield_run_rate": 0.05975,
+      "yield_gap_yahoo_vs_manager": 0.0007090909090909023,
+      "forward_yield_run_rate": 0.05946411483253589,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -4847,9 +4847,9 @@
       "property_yield_pct": 4.17,
       "nav_per_unit": 2.32,
       "nav_currency": "SGD",
-      "p_nav": 0.8965517241379312,
+      "p_nav": 0.9008620689655172,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 11.555554,
+      "trailing_pe": 11.61111,
       "occupancy_pct": 99.7,
       "wale_years": 1.8,
       "wale_basis": "NLA",
@@ -4967,7 +4967,7 @@
         "composite": 84
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.757Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.673Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -4980,8 +4980,8 @@
       "ir_url": "https://flct.frasersproperty.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 0.765,
-      "market_cap": 2924336384,
+      "price": 0.76,
+      "market_cap": 2905223168,
       "fifty_two_week_high": 1.05,
       "fifty_two_week_low": 0.745,
       "fifty_day_avg": 0.855,
@@ -5229,9 +5229,9 @@
           "c": 0.7549999952316284
         }
       ],
-      "quote_time": 1797393590,
+      "quote_time": 1797411856,
       "beta": 0.683,
-      "distribution_yield_ttm": 0.07712418300653595,
+      "distribution_yield_ttm": 0.07763157894736843,
       "yahoo_dividend_yield": 0.0761,
       "dpu_ttm_cents": 5.9,
       "dpu_last_period_cents": 2.95,
@@ -5240,8 +5240,8 @@
       "ex_dividend_date": 1794960000,
       "five_year_avg_div_yield": 0.0571,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": -0.0010241830065359503,
-      "forward_yield_run_rate": 0.07712418300653595,
+      "yield_gap_yahoo_vs_manager": -0.0015315789473684255,
+      "forward_yield_run_rate": 0.07763157894736843,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -5261,9 +5261,9 @@
       "property_yield_pct": 4.7,
       "nav_per_unit": 1.12,
       "nav_currency": "SGD",
-      "p_nav": 0.6830357142857142,
+      "p_nav": 0.6785714285714285,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 76.5,
+      "trailing_pe": 76,
       "occupancy_pct": 96.1,
       "wale_years": 4.9,
       "wale_basis": "GRI",
@@ -5386,7 +5386,7 @@
         "composite": 83
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.860Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.730Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -5648,7 +5648,7 @@
           "c": 1.2200000286102295
         }
       ],
-      "quote_time": 1797393547,
+      "quote_time": 1797411857,
       "beta": 0.281,
       "distribution_yield_ttm": 0.06548780487804878,
       "yahoo_dividend_yield": 0.0656,
@@ -5803,7 +5803,7 @@
         "composite": 71
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.861Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.752Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -5816,8 +5816,8 @@
       "ir_url": "https://www.plifereit.com/investor-relations.html",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 4,
-      "market_cap": 2611013888,
+      "price": 4.02,
+      "market_cap": 2624068864,
       "fifty_two_week_high": 4.31,
       "fifty_two_week_low": 3.84,
       "fifty_day_avg": 3.9828,
@@ -6065,9 +6065,9 @@
           "c": 3.8499999046325684
         }
       ],
-      "quote_time": 1797393570,
+      "quote_time": 1797411857,
       "beta": 0.37,
-      "distribution_yield_ttm": 0.041025,
+      "distribution_yield_ttm": 0.040820895522388066,
       "yahoo_dividend_yield": 0.040999997,
       "dpu_ttm_cents": 16.41,
       "dpu_last_period_cents": 8.77,
@@ -6076,8 +6076,8 @@
       "ex_dividend_date": 1786492800,
       "five_year_avg_div_yield": 0.0348,
       "forward_dpu_guidance": "Singapore hospital minimum rent steps up to S$99.1M in FY2026 under the Annual Rent Review Formula (+ potential revenue-sharing upside, S$0.8M recognised for Q1 2026 to be distributed in 2H 2026); France step-up leases; DPU-accretive EUR38.8M France nursing-home acquisition (completion expected Dec 2026). No quantitative DPU figure.",
-      "yield_gap_yahoo_vs_manager": -0.000025002999999995668,
-      "forward_yield_run_rate": 0.04385,
+      "yield_gap_yahoo_vs_manager": 0.00017910147761193707,
+      "forward_yield_run_rate": 0.04363184079601991,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -6097,9 +6097,9 @@
       "property_yield_pct": 5.65,
       "nav_per_unit": 2.57,
       "nav_currency": "SGD",
-      "p_nav": 1.556420233463035,
+      "p_nav": 1.5642023346303502,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 16,
+      "trailing_pe": 16.08,
       "occupancy_pct": null,
       "wale_years": 14.64,
       "wale_basis": "GRI",
@@ -6220,7 +6220,7 @@
         "composite": 90
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.862Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.770Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -6236,8 +6236,8 @@
         "ticker": "SET",
         "currency": "EUR"
       },
-      "price": 2,
-      "market_cap": 1123803136,
+      "price": 2.03,
+      "market_cap": 1140660224,
       "fifty_two_week_high": 2.6,
       "fifty_two_week_low": 1.99,
       "fifty_day_avg": 2.068,
@@ -6485,9 +6485,9 @@
           "c": 2.049999952316284
         }
       ],
-      "quote_time": 1797391202,
+      "quote_time": 1797406285,
       "beta": 0.53,
-      "distribution_yield_ttm": 0.09417777299999999,
+      "distribution_yield_ttm": 0.09237430935960592,
       "yahoo_dividend_yield": 0.098900005,
       "dpu_ttm_cents": 13.479,
       "dpu_last_period_cents": 6.642,
@@ -6496,9 +6496,9 @@
       "ex_dividend_date": 1787184000,
       "five_year_avg_div_yield": null,
       "forward_dpu_guidance": "Board reaffirmed FY2026 DPS expected to be broadly in line with FY2025 (13.39 euro cents), barring unforeseen circumstances. Proposed internalisation of managers/platform (announced 28 Sep 2026, subject to EGM and approvals) expected to increase pro forma FY2025 DPS by 5.9%; SWI Group to subscribe 40m new securities at €2.00. Target 80+% logistics/light industrial/data centre exposure by 2028.",
-      "yield_gap_yahoo_vs_manager": 0.004722232000000007,
-      "forward_yield_run_rate": 0.092815308,
-      "forward_yield_guidance": 0.09355593000000001,
+      "yield_gap_yahoo_vs_manager": 0.006525695640394083,
+      "forward_yield_run_rate": 0.09103793497536947,
+      "forward_yield_guidance": 0.09176437438423647,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 13.39,
@@ -6517,9 +6517,9 @@
       "property_yield_pct": 5.98,
       "nav_per_unit": 2.02,
       "nav_currency": "EUR",
-      "p_nav": 0.7085294188500001,
+      "p_nav": 0.7223623454927436,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 12.5,
+      "trailing_pe": 12.6875,
       "occupancy_pct": 93.7,
       "wale_years": 4.9,
       "wale_basis": "Weighted Average Lease Expiry 4.9 years as at 30 Jun 2026; WALB 4.0 years",
@@ -6642,7 +6642,7 @@
         "composite": 75
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.898Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.774Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -6655,8 +6655,8 @@
       "ir_url": "https://investor.ouereit.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 0.33,
-      "market_cap": 1831017344,
+      "price": 0.335,
+      "market_cap": 1858760064,
       "fifty_two_week_high": 0.39,
       "fifty_two_week_low": 0.33,
       "fifty_day_avg": 0.3406,
@@ -6904,9 +6904,9 @@
           "c": 0.33500000834465027
         }
       ],
-      "quote_time": 1797393068,
+      "quote_time": 1797411856,
       "beta": 0.687,
-      "distribution_yield_ttm": 0.07606060606060605,
+      "distribution_yield_ttm": 0.07492537313432834,
       "yahoo_dividend_yield": 0.0749,
       "dpu_ttm_cents": 2.51,
       "dpu_last_period_cents": 1.26,
@@ -6915,8 +6915,8 @@
       "ex_dividend_date": 1785283200,
       "five_year_avg_div_yield": 0.06849999999999999,
       "forward_dpu_guidance": "Additional ~50% of 180 George Street expected +3.2% DPU accretive (pro forma 1H2026); S$20M special distribution from CPCA proceeds paid evenly over two years from FY2027; -25bps rates = +0.03c DPU. Office reversions expected to stay positive but SG office occupancy to moderate near term.",
-      "yield_gap_yahoo_vs_manager": -0.0011606060606060564,
-      "forward_yield_run_rate": 0.07636363636363636,
+      "yield_gap_yahoo_vs_manager": -0.0000253731343283492,
+      "forward_yield_run_rate": 0.07522388059701492,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -6936,9 +6936,9 @@
       "property_yield_pct": 3.91,
       "nav_per_unit": 0.55,
       "nav_currency": "SGD",
-      "p_nav": 0.6,
+      "p_nav": 0.6090909090909091,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 33.000004,
+      "trailing_pe": 33.5,
       "occupancy_pct": null,
       "wale_years": 2.1,
       "wale_basis": "GRI",
@@ -7058,7 +7058,7 @@
         "composite": 74
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.976Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.816Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -7320,7 +7320,7 @@
           "c": 0.44999998807907104
         }
       ],
-      "quote_time": 1797393594,
+      "quote_time": 1797411857,
       "beta": 0.483,
       "distribution_yield_ttm": 0.08,
       "yahoo_dividend_yield": 0.0817,
@@ -7476,7 +7476,7 @@
         "composite": 82
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.978Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.839Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -7738,7 +7738,7 @@
           "c": 0.5600000023841858
         }
       ],
-      "quote_time": 1797393593,
+      "quote_time": 1797411857,
       "beta": 0.618,
       "distribution_yield_ttm": 0.06548672566371683,
       "yahoo_dividend_yield": 0.042,
@@ -7892,7 +7892,7 @@
         "composite": 77
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:52.981Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.860Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -7905,8 +7905,8 @@
       "ir_url": "https://esr-reit.listedcompany.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 1.99,
-      "market_cap": 1608034944,
+      "price": 2.01,
+      "market_cap": 1624195968,
       "fifty_two_week_high": 2.82,
       "fifty_two_week_low": 1.85,
       "fifty_day_avg": 1.9876,
@@ -8154,9 +8154,9 @@
           "c": 1.8899999856948853
         }
       ],
-      "quote_time": 1797393595,
+      "quote_time": 1797412002,
       "beta": 0.613,
-      "distribution_yield_ttm": 0.1114824120603015,
+      "distribution_yield_ttm": 0.11037313432835821,
       "yahoo_dividend_yield": 0.113199994,
       "dpu_ttm_cents": 22.185,
       "dpu_last_period_cents": 11.51,
@@ -8165,8 +8165,8 @@
       "ex_dividend_date": 1785801600,
       "five_year_avg_div_yield": 0.06570000000000001,
       "forward_dpu_guidance": "Core DPU expected to continue growing with improved portfolio quality (completed AEIs incl. 29 Tai Seng St, higher occupancy, positive reversions, in-built escalations); Melbourne logistics acquisitions +5.1% DPU accretive; loan margins c.30bps lower on refinancing",
-      "yield_gap_yahoo_vs_manager": 0.0017175819396984954,
-      "forward_yield_run_rate": 0.115678391959799,
+      "yield_gap_yahoo_vs_manager": 0.002826859671641785,
+      "forward_yield_run_rate": 0.1145273631840796,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -8186,9 +8186,9 @@
       "property_yield_pct": 5.82,
       "nav_per_unit": 2.5,
       "nav_currency": "SGD",
-      "p_nav": 0.796,
+      "p_nav": 0.8039999999999999,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 99.5,
+      "trailing_pe": 100.5,
       "occupancy_pct": 91.9,
       "wale_years": 4.8,
       "wale_basis": "GRI",
@@ -8293,9 +8293,9 @@
           "max_inputs": 4
         },
         "distribution": {
-          "score": 75,
+          "score": 65,
           "yieldScore": 55,
-          "sustainScore": 95,
+          "sustainScore": 75,
           "n_inputs": 2,
           "max_inputs": 2
         },
@@ -8306,10 +8306,10 @@
           "n_inputs": 2,
           "max_inputs": 2
         },
-        "composite": 70
+        "composite": 67
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.007Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.873Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -8322,8 +8322,8 @@
       "ir_url": "https://investor.aimsapacreit.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 1.3,
-      "market_cap": 1076186240,
+      "price": 1.31,
+      "market_cap": 1084464512,
       "fifty_two_week_high": 1.67,
       "fifty_two_week_low": 1.27,
       "fifty_day_avg": 1.3562,
@@ -8571,9 +8571,9 @@
           "c": 1.2999999523162842
         }
       ],
-      "quote_time": 1797393597,
+      "quote_time": 1797411856,
       "beta": 0.381,
-      "distribution_yield_ttm": 0.07721538461538462,
+      "distribution_yield_ttm": 0.07662595419847328,
       "yahoo_dividend_yield": 0.0766,
       "dpu_ttm_cents": 10.038,
       "dpu_last_period_cents": 2.571,
@@ -8582,8 +8582,8 @@
       "ex_dividend_date": 1793059200,
       "five_year_avg_div_yield": 0.0676,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": -0.0006153846153846149,
-      "forward_yield_run_rate": 0.07910769230769231,
+      "yield_gap_yahoo_vs_manager": -0.00002595419847327418,
+      "forward_yield_run_rate": 0.07850381679389312,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 4,
@@ -8603,9 +8603,9 @@
       "property_yield_pct": 6.47,
       "nav_per_unit": 1.28,
       "nav_currency": "SGD",
-      "p_nav": 1.015625,
+      "p_nav": 1.0234375,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 9.285714,
+      "trailing_pe": 9.357142,
       "occupancy_pct": 93.7,
       "wale_years": 3.6,
       "wale_basis": "GRI",
@@ -8721,7 +8721,7 @@
         "composite": 76
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.103Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.910Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -8983,7 +8983,7 @@
           "c": 0.625
         }
       ],
-      "quote_time": 1797393593,
+      "quote_time": 1797411857,
       "beta": 0.469,
       "distribution_yield_ttm": 0.08016129032258064,
       "yahoo_dividend_yield": 0.0797,
@@ -9126,7 +9126,7 @@
         "composite": 68
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.105Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.933Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -9388,7 +9388,7 @@
           "c": 0.4699999988079071
         }
       ],
-      "quote_time": 1797393594,
+      "quote_time": 1797411856,
       "beta": 0.477,
       "distribution_yield_ttm": 0.07553191489361702,
       "yahoo_dividend_yield": 0.0694,
@@ -9532,7 +9532,7 @@
         "composite": 81
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.127Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.943Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -9794,7 +9794,7 @@
           "c": 0.5950000286102295
         }
       ],
-      "quote_time": 1797393532,
+      "quote_time": 1797412360,
       "beta": 0.537,
       "distribution_yield_ttm": 0.10748333333333332,
       "yahoo_dividend_yield": 0.1104,
@@ -9943,7 +9943,7 @@
         "composite": 81
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.185Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.977Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -9956,10 +9956,10 @@
       "ir_url": "https://investor.careit.com.sg/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 1.01,
-      "market_cap": 1748446208,
+      "price": 1,
+      "market_cap": 1731134848,
       "fifty_two_week_high": 1.2,
-      "fifty_two_week_low": 0.995,
+      "fifty_two_week_low": 0.99,
       "fifty_day_avg": 1.0374,
       "two_hundred_day_avg": 1.0861,
       "shares_outstanding": 1731134844,
@@ -10205,7 +10205,7 @@
           "c": 1.0299999713897705
         }
       ],
-      "quote_time": 1797391784,
+      "quote_time": 1797411857,
       "beta": null,
       "distribution_yield_ttm": null,
       "yahoo_dividend_yield": 0.0343,
@@ -10218,7 +10218,7 @@
       "forward_dpu_guidance": 6.64,
       "yield_gap_yahoo_vs_manager": null,
       "forward_yield_run_rate": null,
-      "forward_yield_guidance": 0.06574257425742575,
+      "forward_yield_guidance": 0.0664,
       "dpu_ttm_is_stub": true,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 6.64,
@@ -10237,9 +10237,9 @@
       "property_yield_pct": 7.1,
       "nav_per_unit": 0.87,
       "nav_currency": "SGD",
-      "p_nav": 1.160919540229885,
+      "p_nav": 1.1494252873563218,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 25.25,
+      "trailing_pe": 25,
       "occupancy_pct": 93,
       "wale_years": null,
       "wale_basis": null,
@@ -10350,7 +10350,7 @@
         "composite": 92
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.226Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:04.996Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -10363,8 +10363,8 @@
       "ir_url": "https://ir.nttdcreit.com/",
       "trading_currency": "USD",
       "alt_counter": null,
-      "price": 0.89,
-      "market_cap": 926868416,
+      "price": 0.9,
+      "market_cap": 937282688,
       "fifty_two_week_high": 1.06,
       "fifty_two_week_low": 0.845,
       "fifty_day_avg": 0.8996,
@@ -10612,7 +10612,7 @@
           "c": 0.9049999713897705
         }
       ],
-      "quote_time": 1797393546,
+      "quote_time": 1797411857,
       "beta": null,
       "distribution_yield_ttm": null,
       "yahoo_dividend_yield": 0.1092,
@@ -10625,7 +10625,7 @@
       "forward_dpu_guidance": null,
       "yield_gap_yahoo_vs_manager": null,
       "forward_yield_run_rate": null,
-      "forward_yield_guidance": 0.08426966292134831,
+      "forward_yield_guidance": 0.08333333333333331,
       "dpu_ttm_is_stub": true,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 7.5,
@@ -10644,9 +10644,9 @@
       "property_yield_pct": 6.69,
       "nav_per_unit": 1.14,
       "nav_currency": "USD",
-      "p_nav": 0.780701754385965,
+      "p_nav": 0.7894736842105265,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 89,
+      "trailing_pe": 90,
       "occupancy_pct": 95.9,
       "wale_years": 4.3,
       "wale_basis": "by total monthly base rent",
@@ -10763,7 +10763,7 @@
         "composite": 76
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.227Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.027Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -10776,8 +10776,8 @@
       "ir_url": "https://www.digitalcorereit.com/investor-relations/",
       "trading_currency": "USD",
       "alt_counter": null,
-      "price": 0.415,
-      "market_cap": 528250912,
+      "price": 0.42,
+      "market_cap": 534615392,
       "fifty_two_week_high": 0.575,
       "fifty_two_week_low": 0.41,
       "fifty_day_avg": 0.436,
@@ -11025,9 +11025,9 @@
           "c": 0.41499999165534973
         }
       ],
-      "quote_time": 1797393566,
+      "quote_time": 1797411857,
       "beta": 0.926,
-      "distribution_yield_ttm": 0.08674698795180724,
+      "distribution_yield_ttm": 0.08571428571428573,
       "yahoo_dividend_yield": 0.0847,
       "dpu_ttm_cents": 3.6,
       "dpu_last_period_cents": 1.8,
@@ -11036,8 +11036,8 @@
       "ex_dividend_date": 1785888000,
       "five_year_avg_div_yield": 0.0519,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": -0.0020469879518072442,
-      "forward_yield_run_rate": 0.08674698795180724,
+      "yield_gap_yahoo_vs_manager": -0.0010142857142857314,
+      "forward_yield_run_rate": 0.08571428571428573,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -11057,9 +11057,9 @@
       "property_yield_pct": 4.53,
       "nav_per_unit": 0.79,
       "nav_currency": "USD",
-      "p_nav": 0.5253164556962024,
+      "p_nav": 0.5316455696202531,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 13.833333,
+      "trailing_pe": 14,
       "occupancy_pct": 97.3,
       "wale_years": 4.3,
       "wale_basis": "annualised rent",
@@ -11174,7 +11174,7 @@
         "composite": 80
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.247Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.036Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -11436,7 +11436,7 @@
           "c": 0.41999998688697815
         }
       ],
-      "quote_time": 1797385115,
+      "quote_time": 1797399153,
       "beta": 0.779,
       "distribution_yield_ttm": 0.0953658536585366,
       "yahoo_dividend_yield": 0.0877,
@@ -11586,7 +11586,7 @@
         "composite": 72
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.296Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.074Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -11599,8 +11599,8 @@
       "ir_url": "https://ir.uibreit.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 0.735,
-      "market_cap": 1006147520,
+      "price": 0.73,
+      "market_cap": 999302976,
       "fifty_two_week_high": 0.855,
       "fifty_two_week_low": 0.71,
       "fifty_day_avg": 0.7561,
@@ -11848,7 +11848,7 @@
           "c": 0.7300000190734863
         }
       ],
-      "quote_time": 1797393543,
+      "quote_time": 1797411857,
       "beta": null,
       "distribution_yield_ttm": null,
       "yahoo_dividend_yield": 0.0505,
@@ -11861,7 +11861,7 @@
       "forward_dpu_guidance": "No new DPU guidance; manager \"remains highly committed to delivering results in line with the Forecast\". Prospectus PY2027 (FY to 31 Mar 2027) projected DPU 6.8 cents (7.8% yield at IPO price S$0.88). Period NPI S$29.2m was 4.3% below Forecast (weaker JPY, delayed lease commencement at UIB Konan Phase 2); JV share of results 30.3% above Forecast. Growth: two development co-investments (S$74.7m total) and 84 Boon Keng Road AEI (S$2.6m, ~40% pre-committed)",
       "yield_gap_yahoo_vs_manager": null,
       "forward_yield_run_rate": null,
-      "forward_yield_guidance": 0.0925170068027211,
+      "forward_yield_guidance": 0.09315068493150686,
       "dpu_ttm_is_stub": true,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 6.8,
@@ -11880,9 +11880,9 @@
       "property_yield_pct": 5.41,
       "nav_per_unit": 0.85,
       "nav_currency": "SGD",
-      "p_nav": 0.8647058823529412,
+      "p_nav": 0.8588235294117647,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 14.7,
+      "trailing_pe": 14.6,
       "occupancy_pct": 98.1,
       "wale_years": 5.4,
       "wale_basis": "Portfolio WALE by gross rental income for the month of June 2026 (as at 30 June 2026); Singapore 4.9 years, Japan 7.5 years; top-10 tenants WALE 7.8 years. Prospectus (30 Sep 2025) was 5.8 years",
@@ -11989,7 +11989,7 @@
         "composite": 89
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.337Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.074Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -12002,8 +12002,8 @@
       "ir_url": "https://investor.ai-reit.com/",
       "trading_currency": "SGD",
       "alt_counter": null,
-      "price": 0.48,
-      "market_cap": 540026496,
+      "price": 0.485,
+      "market_cap": 545651776,
       "fifty_two_week_high": 0.525,
       "fifty_two_week_low": 0.445,
       "fifty_day_avg": 0.4774,
@@ -12251,9 +12251,9 @@
           "c": 0.47999998927116394
         }
       ],
-      "quote_time": 1797383615,
+      "quote_time": 1797408671,
       "beta": 0.187,
-      "distribution_yield_ttm": 0.08041666666666666,
+      "distribution_yield_ttm": 0.07958762886597938,
       "yahoo_dividend_yield": 0.0846,
       "dpu_ttm_cents": 3.86,
       "dpu_last_period_cents": 2.03,
@@ -12262,8 +12262,8 @@
       "ex_dividend_date": 1785369600,
       "five_year_avg_div_yield": 0.0737,
       "forward_dpu_guidance": "No explicit DPU guidance. ~83% of FY2026 expiring leases renewed and ~2% in progress; >75% of FY2027 renewals in discussion. URA Provisional Permission (Aug 2026) obtained for New Tech Park Phase 3 AEI (~200,000 sq ft new high-tech block). No refinancing obligations until 2028; loan syndication planned 1H2027",
-      "yield_gap_yahoo_vs_manager": 0.004183333333333331,
-      "forward_yield_run_rate": 0.08458333333333333,
+      "yield_gap_yahoo_vs_manager": 0.005012371134020616,
+      "forward_yield_run_rate": 0.08371134020618556,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -12283,9 +12283,9 @@
       "property_yield_pct": 6.96,
       "nav_per_unit": 0.53,
       "nav_currency": "SGD",
-      "p_nav": 0.9056603773584905,
+      "p_nav": 0.9150943396226414,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 6.8571424,
+      "trailing_pe": 6.9285717,
       "occupancy_pct": 96.1,
       "wale_years": 2.4,
       "wale_basis": "by gross rental income (as at 30 September 2026); 2.5 years at 30 Jun 2026",
@@ -12394,7 +12394,7 @@
         "composite": 71
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.343Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.106Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -12799,7 +12799,7 @@
         "composite": 43
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.357Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.117Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -13061,7 +13061,7 @@
           "c": 0.15000000596046448
         }
       ],
-      "quote_time": 1797393447,
+      "quote_time": 1797411975,
       "beta": 0.367,
       "distribution_yield_ttm": 0.13557046979865772,
       "yahoo_dividend_yield": 0.1243,
@@ -13203,7 +13203,7 @@
         "composite": 68
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.419Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.159Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -13465,7 +13465,7 @@
           "c": 0.41999998688697815
         }
       ],
-      "quote_time": 1797392414,
+      "quote_time": 1797411856,
       "beta": -0.084,
       "distribution_yield_ttm": 0.0045783132530120485,
       "yahoo_dividend_yield": 0.0046,
@@ -13605,7 +13605,7 @@
         "composite": 58
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.449Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.163Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -13621,8 +13621,8 @@
         "ticker": "8U7U",
         "currency": "EUR"
       },
-      "price": 0.16,
-      "market_cap": 215174016,
+      "price": 0.158,
+      "market_cap": 212484352,
       "fifty_two_week_high": 0.31,
       "fifty_two_week_low": 0.157,
       "fifty_day_avg": 0.16382,
@@ -13870,9 +13870,9 @@
           "c": 0.16099999845027924
         }
       ],
-      "quote_time": 1797392706,
+      "quote_time": 1797410361,
       "beta": 0.628,
-      "distribution_yield_ttm": 0.065503125,
+      "distribution_yield_ttm": 0.0660379746835443,
       "yahoo_dividend_yield": 0.0699,
       "dpu_ttm_cents": 0.75,
       "dpu_last_period_cents": 0.37,
@@ -13881,8 +13881,8 @@
       "ex_dividend_date": 1786579200,
       "five_year_avg_div_yield": 0.073,
       "forward_dpu_guidance": "No quantitative DPU guidance. Finance costs expected to increase due to refinancing exercises and additional borrowings for Berlin Campus repositioning; manager evaluating strategic and funding options to manage impact on capital structure and distributions. Spanish Portfolio refinancing (extension to Dec 2029) expected to be finalised 2H 2026. Berlin Campus Phase 1 completion expected 3Q 2027; BVG 25-year lease signed Sep 2026.",
-      "yield_gap_yahoo_vs_manager": 0.004396875000000008,
-      "forward_yield_run_rate": 0.06462975,
+      "yield_gap_yahoo_vs_manager": 0.0038620253164557,
+      "forward_yield_run_rate": 0.06515746835443038,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -13902,7 +13902,7 @@
       "property_yield_pct": 4.03,
       "nav_per_unit": 0.46,
       "nav_currency": "SGD",
-      "p_nav": 0.34782608695652173,
+      "p_nav": 0.34347826086956523,
       "p_nav_source": "manager_nav",
       "trailing_pe": null,
       "occupancy_pct": 94.4,
@@ -14018,7 +14018,7 @@
         "composite": 72
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.464Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.189Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -14034,8 +14034,8 @@
         "ticker": "MENU",
         "currency": "SGD"
       },
-      "price": 0.27,
-      "market_cap": 180501952,
+      "price": 0.265,
+      "market_cap": 177159296,
       "fifty_two_week_high": 0.37,
       "fifty_two_week_low": 0.255,
       "fifty_day_avg": 0.2996,
@@ -14283,9 +14283,9 @@
           "c": 0.2800000011920929
         }
       ],
-      "quote_time": 1797389258,
+      "quote_time": 1797411035,
       "beta": 0.748,
-      "distribution_yield_ttm": 0.11277777777777777,
+      "distribution_yield_ttm": 0.11490566037735847,
       "yahoo_dividend_yield": 0.1106,
       "dpu_ttm_cents": 3.045,
       "dpu_last_period_cents": 1.555,
@@ -14294,8 +14294,8 @@
       "ex_dividend_date": 1782172800,
       "five_year_avg_div_yield": 0.09390000000000001,
       "forward_dpu_guidance": "FY2026 DPU expected to rise steadily, underpinned by recent acquisitions and progressive execution of asset repositioning (barring material adverse developments). Net gearing likely to trend towards 35-40% target. Remaining DWP regears for 2028 expiries in progress; Lindsay House PBSA conversion to open Sep 2027.",
-      "yield_gap_yahoo_vs_manager": -0.0021777777777777646,
-      "forward_yield_run_rate": 0.11518518518518517,
+      "yield_gap_yahoo_vs_manager": -0.004305660377358467,
+      "forward_yield_run_rate": 0.11735849056603773,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -14315,9 +14315,9 @@
       "property_yield_pct": 7.38,
       "nav_per_unit": 0.44,
       "nav_currency": "GBP",
-      "p_nav": 0.6136363636363636,
+      "p_nav": 0.6022727272727273,
       "p_nav_source": "manager_nav",
-      "trailing_pe": 3,
+      "trailing_pe": 2.9444442,
       "occupancy_pct": 99.9,
       "wale_years": 7.1,
       "wale_basis": "WALE 7.1 years as at 30 Jun 2026 on a pro forma basis (incl. divestment of four Welsh assets in Jul 2026 and acquisition of five government-leased properties in Aug 2026); basis not further specified.",
@@ -14438,7 +14438,7 @@
         "composite": 89
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.474Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.204Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -14451,8 +14451,8 @@
       "ir_url": "https://investor.manulifeusreit.sg/",
       "trading_currency": "USD",
       "alt_counter": null,
-      "price": 0.033,
-      "market_cap": 58626656,
+      "price": 0.034,
+      "market_cap": 60403228,
       "fifty_two_week_high": 0.075,
       "fifty_two_week_low": 0.03,
       "fifty_day_avg": 0.0329,
@@ -14700,7 +14700,7 @@
           "c": 0.03400000184774399
         }
       ],
-      "quote_time": 1797393146,
+      "quote_time": 1797411856,
       "beta": 1.212,
       "distribution_yield_ttm": 0,
       "yahoo_dividend_yield": 0,
@@ -14732,7 +14732,7 @@
       "property_yield_pct": 5.59,
       "nav_per_unit": 0.19,
       "nav_currency": "USD",
-      "p_nav": 0.1736842105263158,
+      "p_nav": 0.17894736842105263,
       "p_nav_source": "manager_nav",
       "trailing_pe": null,
       "occupancy_pct": 70.4,
@@ -14854,7 +14854,7 @@
         "composite": 32
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.550Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.247Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -15116,7 +15116,7 @@
           "c": 0.10000000149011612
         }
       ],
-      "quote_time": 1797393180,
+      "quote_time": 1797410715,
       "beta": 1.743,
       "distribution_yield_ttm": 0.10421052631578946,
       "yahoo_dividend_yield": 0.0761,
@@ -15273,7 +15273,7 @@
         "composite": 58
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.570Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.284Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -15535,9 +15535,9 @@
           "c": 0.42500001192092896
         }
       ],
-      "quote_time": 1797325951,
+      "quote_time": 1797411595,
       "beta": 0.583,
-      "distribution_yield_ttm": 0.10372093023255814,
+      "distribution_yield_ttm": 0.10372093023255816,
       "yahoo_dividend_yield": 0.1037,
       "dpu_ttm_cents": 4.46,
       "dpu_last_period_cents": 2.16,
@@ -15546,8 +15546,8 @@
       "ex_dividend_date": 1787270400,
       "five_year_avg_div_yield": 0.0872,
       "forward_dpu_guidance": "No quantitative DPU guidance. Manager focused on leasing, disciplined capital recycling (BJ's Quincy sold Sep 2026 at 4.9% above valuation) and prudent growth; no refinancing requirement until February 2028; weighted average interest rate declining.",
-      "yield_gap_yahoo_vs_manager": -0.000020930232558141748,
-      "forward_yield_run_rate": 0.10046511627906977,
+      "yield_gap_yahoo_vs_manager": -0.000020930232558155626,
+      "forward_yield_run_rate": 0.10046511627906979,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -15567,7 +15567,7 @@
       "property_yield_pct": 6.24,
       "nav_per_unit": 0.73,
       "nav_currency": "USD",
-      "p_nav": 0.589041095890411,
+      "p_nav": 0.5890410958904109,
       "p_nav_source": "manager_nav",
       "trailing_pe": 10.75,
       "occupancy_pct": 97.6,
@@ -15681,7 +15681,7 @@
         "composite": 72
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.607Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.286Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -16080,7 +16080,7 @@
         "composite": 47
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-16T04:53:53.616Z",
+      "yahoo_fetched_at": "2026-12-16T20:06:05.287Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     }
   ]

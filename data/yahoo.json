@@ -1,21 +1,21 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T04:53:52.464Z",
+    "generated_at": "2026-12-16T20:06:04.438Z",
     "source": "Yahoo Finance v8 chart + v10 quoteSummary",
     "master_validated": "2026-10-26",
     "auth_mode": "full",
     "fx": {
       "SGD": 1,
-      "USD": 1.3014,
-      "EUR": 1.3974,
-      "GBP": 1.6677
+      "USD": 1.3044,
+      "EUR": 1.3912,
+      "GBP": 1.6632
     }
   },
   "data": [
     {
       "ticker": "C38U",
       "name": "CapitaLand Integrated Commercial Trust",
-      "fetched_at": "2026-12-16T04:53:52.464Z",
+      "fetched_at": "2026-12-16T20:06:04.438Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/C38U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/C38U.SI/"
@@ -23,7 +23,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 2.21,
-        "regularMarketTime": 1797393570,
+        "regularMarketTime": 1797412323,
         "fiftyTwoWeekHigh": 2.57,
         "fiftyTwoWeekLow": 2.16,
         "longName": "CapitaLand Integrated Commercial Trust",
@@ -285,7 +285,7 @@
         "priceToBook": 1.0269517,
         "bookValue": 2.152,
         "trailingPE": 13.812501,
-        "forwardPE": 18.068842,
+        "forwardPE": 18.080667,
         "priceToSalesTrailing12Months": 10.385115,
         "beta": 0.5,
         "fiftyTwoWeekHigh": 2.57,
@@ -303,7 +303,7 @@
     {
       "ticker": "A17U",
       "name": "CapitaLand Ascendas REIT",
-      "fetched_at": "2026-12-16T04:53:52.465Z",
+      "fetched_at": "2026-12-16T20:06:04.439Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/A17U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/A17U.SI/"
@@ -311,7 +311,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 2.09,
-        "regularMarketTime": 1797393570,
+        "regularMarketTime": 1797411963,
         "fiftyTwoWeekHigh": 2.92,
         "fiftyTwoWeekLow": 2.03,
         "longName": "CapitaLand Ascendas REIT",
@@ -569,18 +569,18 @@
         "fiveYearAvgDividendYield": 0.0453,
         "exDividendDate": 1786579200,
         "payoutRatio": 0.7668,
-        "marketCap": 10440299520,
+        "marketCap": 10450313216,
         "priceToBook": 0.9190853,
         "bookValue": 2.274,
         "trailingPE": 13.0625,
         "forwardPE": 13.329931,
-        "priceToSalesTrailing12Months": 6.473709,
+        "priceToSalesTrailing12Months": 6.4799185,
         "beta": 0.539,
         "fiftyTwoWeekHigh": 2.92,
         "fiftyTwoWeekLow": 2.03,
         "fiftyDayAverage": 2.1666,
         "twoHundredDayAverage": 2.4014,
-        "sharesOutstanding": 4995358809,
+        "sharesOutstanding": 5000149821,
         "floatShares": 4991518078,
         "currency": "SGD",
         "longName": "CapitaLand Ascendas REIT",
@@ -591,7 +591,7 @@
     {
       "ticker": "HMN",
       "name": "CapitaLand Ascott Trust",
-      "fetched_at": "2026-12-16T04:53:52.465Z",
+      "fetched_at": "2026-12-16T20:06:04.439Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/HMN.SI",
         "quote_summary": "https://finance.yahoo.com/quote/HMN.SI/"
@@ -599,7 +599,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.805,
-        "regularMarketTime": 1797393598,
+        "regularMarketTime": 1797412286,
         "fiftyTwoWeekHigh": 0.99,
         "fiftyTwoWeekLow": 0.785,
         "longName": "CapitaLand Ascott Trust",
@@ -879,17 +879,17 @@
     {
       "ticker": "AU8U",
       "name": "CapitaLand China Trust",
-      "fetched_at": "2026-12-16T04:53:52.466Z",
+      "fetched_at": "2026-12-16T20:06:04.440Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/AU8U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/AU8U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.545,
-        "regularMarketTime": 1797393592,
+        "regularMarketPrice": 0.53,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 0.81,
-        "fiftyTwoWeekLow": 0.535,
+        "fiftyTwoWeekLow": 0.53,
         "longName": "CapitaLand China Trust",
         "shortName": "CapLand China T",
         "firstTradeDate": 1196298000,
@@ -1145,15 +1145,15 @@
         "fiveYearAvgDividendYield": 0.0673,
         "exDividendDate": 1786579200,
         "payoutRatio": null,
-        "marketCap": 957646912,
-        "priceToBook": 0.5225312,
+        "marketCap": 931289536,
+        "priceToBook": 0.50814956,
         "bookValue": 1.043,
         "trailingPE": null,
-        "forwardPE": 11.232482,
-        "priceToSalesTrailing12Months": 3.2269104,
+        "forwardPE": 10.92333,
+        "priceToSalesTrailing12Months": 3.1380959,
         "beta": 0.693,
         "fiftyTwoWeekHigh": 0.81,
-        "fiftyTwoWeekLow": 0.535,
+        "fiftyTwoWeekLow": 0.53,
         "fiftyDayAverage": 0.5962,
         "twoHundredDayAverage": 0.6372,
         "sharesOutstanding": 1757150191,
@@ -1168,7 +1168,7 @@
     {
       "ticker": "CY6U",
       "name": "CapitaLand India Trust",
-      "fetched_at": "2026-12-16T04:53:52.601Z",
+      "fetched_at": "2026-12-16T20:06:04.545Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/CY6U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/CY6U.SI/"
@@ -1176,7 +1176,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.885,
-        "regularMarketTime": 1797393574,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.32,
         "fiftyTwoWeekLow": 0.83,
         "longName": "CapitaLand India Trust",
@@ -1456,7 +1456,7 @@
     {
       "ticker": "M44U",
       "name": "Mapletree Logistics Trust",
-      "fetched_at": "2026-12-16T04:53:52.617Z",
+      "fetched_at": "2026-12-16T20:06:04.565Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/M44U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/M44U.SI/"
@@ -1464,7 +1464,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.98,
-        "regularMarketTime": 1797393567,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.37,
         "fiftyTwoWeekLow": 0.965,
         "longName": "Mapletree Logistics Trust",
@@ -1744,7 +1744,7 @@
     {
       "ticker": "ME8U",
       "name": "Mapletree Industrial Trust",
-      "fetched_at": "2026-12-16T04:53:52.620Z",
+      "fetched_at": "2026-12-16T20:06:04.574Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/ME8U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/ME8U.SI/"
@@ -1752,7 +1752,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 1.6,
-        "regularMarketTime": 1797393570,
+        "regularMarketTime": 1797412517,
         "fiftyTwoWeekHigh": 2.13,
         "fiftyTwoWeekLow": 1.56,
         "longName": "Mapletree Industrial Trust",
@@ -2014,7 +2014,7 @@
         "priceToBook": 0.98643655,
         "bookValue": 1.622,
         "trailingPE": 0.27164686,
-        "forwardPE": 13.593883,
+        "forwardPE": 13.59966,
         "priceToSalesTrailing12Months": 6.979641,
         "beta": 0.366,
         "fiftyTwoWeekHigh": 2.13,
@@ -2032,15 +2032,15 @@
     {
       "ticker": "N2IU",
       "name": "Mapletree Pan Asia Commercial Trust",
-      "fetched_at": "2026-12-16T04:53:52.639Z",
+      "fetched_at": "2026-12-16T20:06:04.577Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/N2IU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/N2IU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 1.1,
-        "regularMarketTime": 1797393554,
+        "regularMarketPrice": 1.09,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.49,
         "fiftyTwoWeekLow": 1.07,
         "longName": "Mapletree Pan Asia Commercial Trust",
@@ -2298,12 +2298,12 @@
         "fiveYearAvgDividendYield": 0.0567,
         "exDividendDate": 1793923200,
         "payoutRatio": 1.6534,
-        "marketCap": 5820589568,
-        "priceToBook": 0.63510394,
+        "marketCap": 5767674880,
+        "priceToBook": 0.6293303,
         "bookValue": 1.732,
-        "trailingPE": 22,
-        "forwardPE": 14.469876,
-        "priceToSalesTrailing12Months": 6.839754,
+        "trailingPE": 21.800001,
+        "forwardPE": 14.338332,
+        "priceToSalesTrailing12Months": 6.777574,
         "beta": 0.55,
         "fiftyTwoWeekHigh": 1.49,
         "fiftyTwoWeekLow": 1.07,
@@ -2320,15 +2320,15 @@
     {
       "ticker": "K71U",
       "name": "Keppel REIT",
-      "fetched_at": "2026-12-16T04:53:52.731Z",
+      "fetched_at": "2026-12-16T20:06:04.638Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/K71U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/K71U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.8,
-        "regularMarketTime": 1797393511,
+        "regularMarketPrice": 0.795,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.01,
         "fiftyTwoWeekLow": 0.78,
         "longName": "Keppel REIT",
@@ -2586,12 +2586,12 @@
         "fiveYearAvgDividendYield": 0.0558,
         "exDividendDate": 1785888000,
         "payoutRatio": 0.46130002,
-        "marketCap": 3994545920,
-        "priceToBook": 0.64308685,
+        "marketCap": 3969580032,
+        "priceToBook": 0.63906753,
         "bookValue": 1.244,
-        "trailingPE": 7.2727275,
-        "forwardPE": 19.143335,
-        "priceToSalesTrailing12Months": 8.983775,
+        "trailingPE": 7.227273,
+        "forwardPE": 19.02369,
+        "priceToSalesTrailing12Months": 8.927627,
         "beta": 0.389,
         "fiftyTwoWeekHigh": 1.01,
         "fiftyTwoWeekLow": 0.78,
@@ -2608,15 +2608,15 @@
     {
       "ticker": "AJBU",
       "name": "Keppel DC REIT",
-      "fetched_at": "2026-12-16T04:53:52.738Z",
+      "fetched_at": "2026-12-16T20:06:04.664Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/AJBU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/AJBU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 2.01,
-        "regularMarketTime": 1797393570,
+        "regularMarketPrice": 1.99,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 2.42,
         "fiftyTwoWeekLow": 1.95,
         "longName": "Keppel DC REIT",
@@ -2874,12 +2874,12 @@
         "fiveYearAvgDividendYield": 0.036000000000000004,
         "exDividendDate": 1788825600,
         "payoutRatio": 0.5618,
-        "marketCap": 5531924992,
-        "priceToBook": 1.163868,
+        "marketCap": 5476880896,
+        "priceToBook": 1.1522872,
         "bookValue": 1.727,
-        "trailingPE": 11.166666,
-        "forwardPE": 15.765943,
-        "priceToSalesTrailing12Months": 11.717673,
+        "trailingPE": 11.055555,
+        "forwardPE": 15.609068,
+        "priceToSalesTrailing12Months": 11.601079,
         "beta": 0.861,
         "fiftyTwoWeekHigh": 2.42,
         "fiftyTwoWeekLow": 1.95,
@@ -2896,17 +2896,17 @@
     {
       "ticker": "CMOU",
       "name": "KORE US REIT",
-      "fetched_at": "2026-12-16T04:53:52.739Z",
+      "fetched_at": "2026-12-16T20:06:04.666Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/CMOU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/CMOU.SI/"
       },
       "chart": {
         "currency": "USD",
-        "regularMarketPrice": 0.132,
-        "regularMarketTime": 1797324751,
+        "regularMarketPrice": 0.13,
+        "regularMarketTime": 1797411582,
         "fiftyTwoWeekHigh": 0.26,
-        "fiftyTwoWeekLow": 0.13,
+        "fiftyTwoWeekLow": 0.128,
         "longName": "KORE US REIT",
         "shortName": "KOREReitUSD",
         "firstTradeDate": 1510189200,
@@ -3162,15 +3162,15 @@
         "fiveYearAvgDividendYield": 0.1065,
         "exDividendDate": 1785801600,
         "payoutRatio": 0.589,
-        "marketCap": 137867424,
-        "priceToBook": 0.1888412,
+        "marketCap": 135778528,
+        "priceToBook": 0.18597996,
         "bookValue": 0.699,
         "trailingPE": null,
-        "forwardPE": 3.9402983,
-        "priceToSalesTrailing12Months": 0.9055034,
+        "forwardPE": 3.8805969,
+        "priceToSalesTrailing12Months": 0.89178365,
         "beta": 1.707,
         "fiftyTwoWeekHigh": 0.26,
-        "fiftyTwoWeekLow": 0.13,
+        "fiftyTwoWeekLow": 0.128,
         "fiftyDayAverage": 0.14216,
         "twoHundredDayAverage": 0.171775,
         "sharesOutstanding": 1044450254,
@@ -3184,15 +3184,15 @@
     {
       "ticker": "J69U",
       "name": "Frasers Centrepoint Trust",
-      "fetched_at": "2026-12-16T04:53:52.757Z",
+      "fetched_at": "2026-12-16T20:06:04.673Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/J69U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/J69U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 2.08,
-        "regularMarketTime": 1797393595,
+        "regularMarketPrice": 2.09,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 2.37,
         "fiftyTwoWeekLow": 2.03,
         "longName": "Frasers Centrepoint Trust",
@@ -3450,12 +3450,12 @@
         "fiveYearAvgDividendYield": 0.0535,
         "exDividendDate": 1793232000,
         "payoutRatio": 0.6867,
-        "marketCap": 4256176640,
-        "priceToBook": 0.8950086,
+        "marketCap": 4276638976,
+        "priceToBook": 0.89931154,
         "bookValue": 2.324,
-        "trailingPE": 11.555554,
-        "forwardPE": 16.894087,
-        "priceToSalesTrailing12Months": 7.5310564,
+        "trailingPE": 11.61111,
+        "forwardPE": 16.975307,
+        "priceToSalesTrailing12Months": 7.567263,
         "beta": 0.318,
         "fiftyTwoWeekHigh": 2.37,
         "fiftyTwoWeekLow": 2.03,
@@ -3472,15 +3472,15 @@
     {
       "ticker": "BUOU",
       "name": "Frasers Logistics & Commercial Trust",
-      "fetched_at": "2026-12-16T04:53:52.860Z",
+      "fetched_at": "2026-12-16T20:06:04.730Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/BUOU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/BUOU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.765,
-        "regularMarketTime": 1797393590,
+        "regularMarketPrice": 0.76,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 1.05,
         "fiftyTwoWeekLow": 0.745,
         "longName": "Frasers Logistics & Commercial Trust",
@@ -3738,12 +3738,12 @@
         "fiveYearAvgDividendYield": 0.0571,
         "exDividendDate": 1794960000,
         "payoutRatio": 1.0605999,
-        "marketCap": 2924336384,
-        "priceToBook": 0.7103064,
+        "marketCap": 2905223168,
+        "priceToBook": 0.70566386,
         "bookValue": 1.077,
-        "trailingPE": 76.5,
-        "forwardPE": 13.423564,
-        "priceToSalesTrailing12Months": 5.918823,
+        "trailingPE": 76,
+        "forwardPE": 13.293944,
+        "priceToSalesTrailing12Months": 5.880138,
         "beta": 0.683,
         "fiftyTwoWeekHigh": 1.05,
         "fiftyTwoWeekLow": 0.745,
@@ -3760,12 +3760,12 @@
       "summary_carried_fields": [
         "payoutRatio"
       ],
-      "summary_carried_since": "2026-12-15T08:07:48.229Z"
+      "summary_carried_since": "2026-12-16T04:53:52.860Z"
     },
     {
       "ticker": "T82U",
       "name": "Suntec REIT",
-      "fetched_at": "2026-12-16T04:53:52.861Z",
+      "fetched_at": "2026-12-16T20:06:04.752Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/T82U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/T82U.SI/"
@@ -3773,7 +3773,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 1.23,
-        "regularMarketTime": 1797393547,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.58,
         "fiftyTwoWeekLow": 1.2,
         "longName": "Suntec Real Estate Investment Trust",
@@ -4053,15 +4053,15 @@
     {
       "ticker": "C2PU",
       "name": "Parkway Life REIT",
-      "fetched_at": "2026-12-16T04:53:52.862Z",
+      "fetched_at": "2026-12-16T20:06:04.770Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/C2PU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/C2PU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 4,
-        "regularMarketTime": 1797393570,
+        "regularMarketPrice": 4.02,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 4.31,
         "fiftyTwoWeekLow": 3.84,
         "longName": "Parkway Life Real Estate Investment Trust",
@@ -4319,12 +4319,12 @@
         "fiveYearAvgDividendYield": 0.0348,
         "exDividendDate": 1786492800,
         "payoutRatio": 0.6041,
-        "marketCap": 2611013888,
-        "priceToBook": 1.5564203,
-        "bookValue": 2.57,
-        "trailingPE": 16,
-        "forwardPE": 21.62279,
-        "priceToSalesTrailing12Months": 16.949461,
+        "marketCap": 2624068864,
+        "priceToBook": 1.5883051,
+        "bookValue": 2.531,
+        "trailingPE": 16.08,
+        "forwardPE": 21.730904,
+        "priceToSalesTrailing12Months": 17.034208,
         "beta": 0.37,
         "fiftyTwoWeekHigh": 4.31,
         "fiftyTwoWeekLow": 3.84,
@@ -4341,15 +4341,15 @@
     {
       "ticker": "SEB",
       "name": "Stoneweg Europe Stapled Trust",
-      "fetched_at": "2026-12-16T04:53:52.898Z",
+      "fetched_at": "2026-12-16T20:06:04.774Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/SEB.SI",
         "quote_summary": "https://finance.yahoo.com/quote/SEB.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 2,
-        "regularMarketTime": 1797391202,
+        "regularMarketPrice": 2.03,
+        "regularMarketTime": 1797406285,
         "fiftyTwoWeekHigh": 2.6,
         "fiftyTwoWeekLow": 1.99,
         "longName": "Stoneweg Europe Stapled Trust",
@@ -4607,12 +4607,12 @@
         "fiveYearAvgDividendYield": null,
         "exDividendDate": 1787184000,
         "payoutRatio": 1.2718,
-        "marketCap": 1123803136,
-        "priceToBook": 0.6890055,
+        "marketCap": 1140660224,
+        "priceToBook": 0.6993406,
         "bookValue": 2.9027345,
-        "trailingPE": 12.5,
+        "trailingPE": 12.6875,
         "forwardPE": null,
-        "priceToSalesTrailing12Months": 5.293368,
+        "priceToSalesTrailing12Months": 5.3727684,
         "beta": 0.53,
         "fiftyTwoWeekHigh": 2.6,
         "fiftyTwoWeekLow": 1.99,
@@ -4629,15 +4629,15 @@
     {
       "ticker": "TS0U",
       "name": "OUE REIT",
-      "fetched_at": "2026-12-16T04:53:52.976Z",
+      "fetched_at": "2026-12-16T20:06:04.816Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/TS0U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/TS0U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.33,
-        "regularMarketTime": 1797393068,
+        "regularMarketPrice": 0.335,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 0.39,
         "fiftyTwoWeekLow": 0.33,
         "longName": "OUE Real Estate Investment Trust",
@@ -4895,12 +4895,12 @@
         "fiveYearAvgDividendYield": 0.06849999999999999,
         "exDividendDate": 1785283200,
         "payoutRatio": null,
-        "marketCap": 1831017344,
-        "priceToBook": 0.5924596,
+        "marketCap": 1858760064,
+        "priceToBook": 0.6014363,
         "bookValue": 0.557,
-        "trailingPE": 33.000004,
-        "forwardPE": 14.798207,
-        "priceToSalesTrailing12Months": 6.334626,
+        "trailingPE": 33.5,
+        "forwardPE": 15.022423,
+        "priceToSalesTrailing12Months": 6.4306054,
         "beta": 0.687,
         "fiftyTwoWeekHigh": 0.39,
         "fiftyTwoWeekLow": 0.33,
@@ -4918,7 +4918,7 @@
     {
       "ticker": "P40U",
       "name": "Starhill Global REIT",
-      "fetched_at": "2026-12-16T04:53:52.978Z",
+      "fetched_at": "2026-12-16T20:06:04.839Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/P40U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/P40U.SI/"
@@ -4926,7 +4926,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.46,
-        "regularMarketTime": 1797393594,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 0.6,
         "fiftyTwoWeekLow": 0.45,
         "longName": "Starhill Global Real Estate Investment Trust",
@@ -5206,7 +5206,7 @@
     {
       "ticker": "JYEU",
       "name": "Lendlease Global Commercial REIT",
-      "fetched_at": "2026-12-16T04:53:52.981Z",
+      "fetched_at": "2026-12-16T20:06:04.860Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/JYEU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/JYEU.SI/"
@@ -5214,7 +5214,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.565,
-        "regularMarketTime": 1797393593,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 0.66,
         "fiftyTwoWeekLow": 0.515,
         "longName": "Lendlease Global Commercial REIT",
@@ -5494,15 +5494,15 @@
     {
       "ticker": "9A4U",
       "name": "ESR REIT",
-      "fetched_at": "2026-12-16T04:53:53.007Z",
+      "fetched_at": "2026-12-16T20:06:04.873Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/9A4U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/9A4U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 1.99,
-        "regularMarketTime": 1797393595,
+        "regularMarketPrice": 2.01,
+        "regularMarketTime": 1797412002,
         "fiftyTwoWeekHigh": 2.82,
         "fiftyTwoWeekLow": 1.85,
         "longName": "ESR-REIT",
@@ -5760,12 +5760,12 @@
         "fiveYearAvgDividendYield": 0.06570000000000001,
         "exDividendDate": 1785801600,
         "payoutRatio": null,
-        "marketCap": 1608034944,
-        "priceToBook": 0.7956818,
+        "marketCap": 1624195968,
+        "priceToBook": 0.8036786,
         "bookValue": 2.501,
-        "trailingPE": 99.5,
-        "forwardPE": 9.680872,
-        "priceToSalesTrailing12Months": 3.5790977,
+        "trailingPE": 100.5,
+        "forwardPE": 9.778167,
+        "priceToSalesTrailing12Months": 3.6150684,
         "beta": 0.613,
         "fiftyTwoWeekHigh": 2.82,
         "fiftyTwoWeekLow": 1.85,
@@ -5783,15 +5783,15 @@
     {
       "ticker": "O5RU",
       "name": "AIMS APAC REIT",
-      "fetched_at": "2026-12-16T04:53:53.103Z",
+      "fetched_at": "2026-12-16T20:06:04.910Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/O5RU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/O5RU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 1.3,
-        "regularMarketTime": 1797393597,
+        "regularMarketPrice": 1.31,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 1.67,
         "fiftyTwoWeekLow": 1.27,
         "longName": "AIMS APAC REIT",
@@ -6049,12 +6049,12 @@
         "fiveYearAvgDividendYield": 0.0676,
         "exDividendDate": 1793059200,
         "payoutRatio": 0.7132,
-        "marketCap": 1076186240,
-        "priceToBook": 1.016419,
+        "marketCap": 1084464512,
+        "priceToBook": 1.0242376,
         "bookValue": 1.279,
-        "trailingPE": 9.285714,
-        "forwardPE": 11.016949,
-        "priceToSalesTrailing12Months": 5.4185905,
+        "trailingPE": 9.357142,
+        "forwardPE": 11.101694,
+        "priceToSalesTrailing12Months": 5.4602714,
         "beta": 0.381,
         "fiftyTwoWeekHigh": 1.67,
         "fiftyTwoWeekLow": 1.27,
@@ -6071,7 +6071,7 @@
     {
       "ticker": "J85",
       "name": "CDL Hospitality Trusts",
-      "fetched_at": "2026-12-16T04:53:53.105Z",
+      "fetched_at": "2026-12-16T20:06:04.933Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/J85.SI",
         "quote_summary": "https://finance.yahoo.com/quote/J85.SI/"
@@ -6079,7 +6079,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.62,
-        "regularMarketTime": 1797393593,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 0.885,
         "fiftyTwoWeekLow": 0.61,
         "longName": "CDL Hospitality Trusts",
@@ -6360,7 +6360,7 @@
     {
       "ticker": "Q5T",
       "name": "Far East Hospitality Trust",
-      "fetched_at": "2026-12-16T04:53:53.127Z",
+      "fetched_at": "2026-12-16T20:06:04.943Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/Q5T.SI",
         "quote_summary": "https://finance.yahoo.com/quote/Q5T.SI/"
@@ -6368,7 +6368,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.47,
-        "regularMarketTime": 1797393594,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 0.625,
         "fiftyTwoWeekLow": 0.46,
         "longName": "Far East Hospitality Trust",
@@ -6648,7 +6648,7 @@
     {
       "ticker": "CRPU",
       "name": "Sasseur REIT",
-      "fetched_at": "2026-12-16T04:53:53.185Z",
+      "fetched_at": "2026-12-16T20:06:04.977Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/CRPU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/CRPU.SI/"
@@ -6656,7 +6656,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.6,
-        "regularMarketTime": 1797393532,
+        "regularMarketTime": 1797412360,
         "fiftyTwoWeekHigh": 0.72,
         "fiftyTwoWeekLow": 0.585,
         "longName": "Sasseur Real Estate Investment Trust",
@@ -6936,17 +6936,17 @@
     {
       "ticker": "8C8U",
       "name": "Centurion Accommodation REIT",
-      "fetched_at": "2026-12-16T04:53:53.226Z",
+      "fetched_at": "2026-12-16T20:06:04.996Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/8C8U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/8C8U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 1.01,
-        "regularMarketTime": 1797391784,
+        "regularMarketPrice": 1,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.2,
-        "fiftyTwoWeekLow": 0.995,
+        "fiftyTwoWeekLow": 0.99,
         "longName": "Centurion Accommodation REIT",
         "shortName": "Cent Accom REIT",
         "firstTradeDate": 1758762000,
@@ -7202,15 +7202,15 @@
         "fiveYearAvgDividendYield": null,
         "exDividendDate": 1786579200,
         "payoutRatio": 0,
-        "marketCap": 1748446208,
-        "priceToBook": 1.1556064,
+        "marketCap": 1731134848,
+        "priceToBook": 1.1441648,
         "bookValue": 0.874,
-        "trailingPE": 25.25,
-        "forwardPE": 14.227355,
-        "priceToSalesTrailing12Months": 13.324794,
+        "trailingPE": 25,
+        "forwardPE": 14.084507,
+        "priceToSalesTrailing12Months": 13.192865,
         "beta": null,
         "fiftyTwoWeekHigh": 1.2,
-        "fiftyTwoWeekLow": 0.995,
+        "fiftyTwoWeekLow": 0.99,
         "fiftyDayAverage": 1.0374,
         "twoHundredDayAverage": 1.0861,
         "sharesOutstanding": 1731134844,
@@ -7224,15 +7224,15 @@
     {
       "ticker": "NTDU",
       "name": "NTT DC REIT",
-      "fetched_at": "2026-12-16T04:53:53.227Z",
+      "fetched_at": "2026-12-16T20:06:05.027Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/NTDU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/NTDU.SI/"
       },
       "chart": {
         "currency": "USD",
-        "regularMarketPrice": 0.89,
-        "regularMarketTime": 1797393546,
+        "regularMarketPrice": 0.9,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 1.06,
         "fiftyTwoWeekLow": 0.845,
         "longName": "NTT DC REIT",
@@ -7490,12 +7490,12 @@
         "fiveYearAvgDividendYield": null,
         "exDividendDate": 1794960000,
         "payoutRatio": 0,
-        "marketCap": 926868416,
-        "priceToBook": 0.7897072,
+        "marketCap": 937282688,
+        "priceToBook": 0.7985803,
         "bookValue": 1.127,
-        "trailingPE": 89,
-        "forwardPE": 8.960032,
-        "priceToSalesTrailing12Months": 4.2083898,
+        "trailingPE": 90,
+        "forwardPE": 9.060706,
+        "priceToSalesTrailing12Months": 4.2556753,
         "beta": null,
         "fiftyTwoWeekHigh": 1.06,
         "fiftyTwoWeekLow": 0.845,
@@ -7512,20 +7512,20 @@
       "summary_carried_fields": [
         "payoutRatio"
       ],
-      "summary_carried_since": "2026-12-15T08:07:48.490Z"
+      "summary_carried_since": "2026-12-16T04:53:53.227Z"
     },
     {
       "ticker": "DCRU",
       "name": "Digital Core REIT",
-      "fetched_at": "2026-12-16T04:53:53.247Z",
+      "fetched_at": "2026-12-16T20:06:05.036Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/DCRU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/DCRU.SI/"
       },
       "chart": {
         "currency": "USD",
-        "regularMarketPrice": 0.415,
-        "regularMarketTime": 1797393566,
+        "regularMarketPrice": 0.42,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 0.575,
         "fiftyTwoWeekLow": 0.41,
         "longName": "Digital Core REIT",
@@ -7783,12 +7783,12 @@
         "fiveYearAvgDividendYield": 0.0519,
         "exDividendDate": 1785888000,
         "payoutRatio": 1.25,
-        "marketCap": 528250912,
-        "priceToBook": 0.52332914,
+        "marketCap": 534615392,
+        "priceToBook": 0.5296343,
         "bookValue": 0.793,
-        "trailingPE": 13.833333,
-        "forwardPE": 8.77193,
-        "priceToSalesTrailing12Months": 2.6734698,
+        "trailingPE": 14,
+        "forwardPE": 8.877616,
+        "priceToSalesTrailing12Months": 2.7056804,
         "beta": 0.926,
         "fiftyTwoWeekHigh": 0.575,
         "fiftyTwoWeekLow": 0.41,
@@ -7805,7 +7805,7 @@
     {
       "ticker": "DHLU",
       "name": "Daiwa House Logistics Trust",
-      "fetched_at": "2026-12-16T04:53:53.296Z",
+      "fetched_at": "2026-12-16T20:06:05.074Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/DHLU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/DHLU.SI/"
@@ -7813,7 +7813,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.41,
-        "regularMarketTime": 1797385115,
+        "regularMarketTime": 1797399153,
         "fiftyTwoWeekHigh": 0.57,
         "fiftyTwoWeekLow": 0.38,
         "longName": "Daiwa House Logistics Trust",
@@ -8093,15 +8093,15 @@
     {
       "ticker": "UIBU",
       "name": "UI Boustead REIT",
-      "fetched_at": "2026-12-16T04:53:53.337Z",
+      "fetched_at": "2026-12-16T20:06:05.074Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/UIBU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/UIBU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.735,
-        "regularMarketTime": 1797393543,
+        "regularMarketPrice": 0.73,
+        "regularMarketTime": 1797411857,
         "fiftyTwoWeekHigh": 0.855,
         "fiftyTwoWeekLow": 0.71,
         "longName": "UI Boustead Real Estate Investment Trust",
@@ -8359,12 +8359,12 @@
         "fiveYearAvgDividendYield": null,
         "exDividendDate": 1793664000,
         "payoutRatio": 0,
-        "marketCap": 1006147520,
-        "priceToBook": 0.8606558,
+        "marketCap": 999302976,
+        "priceToBook": 0.854801,
         "bookValue": 0.854,
-        "trailingPE": 14.7,
-        "forwardPE": 12.457627,
-        "priceToSalesTrailing12Months": 8.928534,
+        "trailingPE": 14.6,
+        "forwardPE": 12.372882,
+        "priceToSalesTrailing12Months": 8.867795,
         "beta": null,
         "fiftyTwoWeekHigh": 0.855,
         "fiftyTwoWeekLow": 0.71,
@@ -8381,15 +8381,15 @@
     {
       "ticker": "M1GU",
       "name": "Alpha Integrated REIT",
-      "fetched_at": "2026-12-16T04:53:53.343Z",
+      "fetched_at": "2026-12-16T20:06:05.106Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/M1GU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/M1GU.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.48,
-        "regularMarketTime": 1797383615,
+        "regularMarketPrice": 0.485,
+        "regularMarketTime": 1797408671,
         "fiftyTwoWeekHigh": 0.525,
         "fiftyTwoWeekLow": 0.445,
         "longName": "Alpha Integrated Real Estate Investment Trust",
@@ -8647,12 +8647,12 @@
         "fiveYearAvgDividendYield": 0.0737,
         "exDividendDate": 1785369600,
         "payoutRatio": 0.5206,
-        "marketCap": 540026496,
-        "priceToBook": 0.9073724,
+        "marketCap": 545651776,
+        "priceToBook": 0.9168242,
         "bookValue": 0.529,
-        "trailingPE": 6.8571424,
-        "forwardPE": 16,
-        "priceToSalesTrailing12Months": 4.3848624,
+        "trailingPE": 6.9285717,
+        "forwardPE": 16.166668,
+        "priceToSalesTrailing12Months": 4.430538,
         "beta": 0.187,
         "fiftyTwoWeekHigh": 0.525,
         "fiftyTwoWeekLow": 0.445,
@@ -8669,7 +8669,7 @@
     {
       "ticker": "D5IU",
       "name": "Landmark REIT",
-      "fetched_at": "2026-12-16T04:53:53.357Z",
+      "fetched_at": "2026-12-16T20:06:05.117Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/D5IU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/D5IU.SI/"
@@ -8957,7 +8957,7 @@
     {
       "ticker": "AW9U",
       "name": "First REIT",
-      "fetched_at": "2026-12-16T04:53:53.419Z",
+      "fetched_at": "2026-12-16T20:06:05.159Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/AW9U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/AW9U.SI/"
@@ -8965,7 +8965,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.149,
-        "regularMarketTime": 1797393447,
+        "regularMarketTime": 1797411975,
         "fiftyTwoWeekHigh": 0.28,
         "fiftyTwoWeekLow": 0.148,
         "longName": "First Real Estate Investment Trust",
@@ -9245,7 +9245,7 @@
     {
       "ticker": "BMGU",
       "name": "BHG Retail REIT",
-      "fetched_at": "2026-12-16T04:53:53.449Z",
+      "fetched_at": "2026-12-16T20:06:05.163Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/BMGU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/BMGU.SI/"
@@ -9253,7 +9253,7 @@
       "chart": {
         "currency": "SGD",
         "regularMarketPrice": 0.415,
-        "regularMarketTime": 1797392414,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 0.49,
         "fiftyTwoWeekLow": 0.35,
         "longName": "BHG Retail REIT",
@@ -9533,15 +9533,15 @@
     {
       "ticker": "UD1U",
       "name": "IREIT Global",
-      "fetched_at": "2026-12-16T04:53:53.464Z",
+      "fetched_at": "2026-12-16T20:06:05.189Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/UD1U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/UD1U.SI/"
       },
       "chart": {
         "currency": "SGD",
-        "regularMarketPrice": 0.16,
-        "regularMarketTime": 1797392706,
+        "regularMarketPrice": 0.158,
+        "regularMarketTime": 1797410361,
         "fiftyTwoWeekHigh": 0.31,
         "fiftyTwoWeekLow": 0.157,
         "longName": "IREIT Global",
@@ -9799,12 +9799,12 @@
         "fiveYearAvgDividendYield": 0.073,
         "exDividendDate": 1786579200,
         "payoutRatio": 2.8358,
-        "marketCap": 215174016,
-        "priceToBook": 0.3539957,
+        "marketCap": 212484352,
+        "priceToBook": 0.34957078,
         "bookValue": 0.4519829,
         "trailingPE": null,
-        "forwardPE": 11.150865,
-        "priceToSalesTrailing12Months": 4.317902,
+        "forwardPE": 11.011479,
+        "priceToSalesTrailing12Months": 4.2639284,
         "beta": 0.628,
         "fiftyTwoWeekHigh": 0.31,
         "fiftyTwoWeekLow": 0.157,
@@ -9821,15 +9821,15 @@
     {
       "ticker": "MXNU",
       "name": "Elite UK REIT",
-      "fetched_at": "2026-12-16T04:53:53.474Z",
+      "fetched_at": "2026-12-16T20:06:05.204Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/MXNU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/MXNU.SI/"
       },
       "chart": {
         "currency": "GBP",
-        "regularMarketPrice": 0.27,
-        "regularMarketTime": 1797389258,
+        "regularMarketPrice": 0.265,
+        "regularMarketTime": 1797411035,
         "fiftyTwoWeekHigh": 0.37,
         "fiftyTwoWeekLow": 0.255,
         "longName": "Elite UK REIT",
@@ -10087,12 +10087,12 @@
         "fiveYearAvgDividendYield": 0.09390000000000001,
         "exDividendDate": 1782172800,
         "payoutRatio": 0.32689998,
-        "marketCap": 180501952,
-        "priceToBook": 0.61503416,
+        "marketCap": 177159296,
+        "priceToBook": 0.6036446,
         "bookValue": 0.439,
-        "trailingPE": 3,
-        "forwardPE": 9.843238,
-        "priceToSalesTrailing12Months": 4.901481,
+        "trailingPE": 2.9444442,
+        "forwardPE": 9.660954,
+        "priceToSalesTrailing12Months": 4.8107123,
         "beta": 0.748,
         "fiftyTwoWeekHigh": 0.37,
         "fiftyTwoWeekLow": 0.255,
@@ -10109,15 +10109,15 @@
     {
       "ticker": "BTOU",
       "name": "Manulife US REIT",
-      "fetched_at": "2026-12-16T04:53:53.550Z",
+      "fetched_at": "2026-12-16T20:06:05.247Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/BTOU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/BTOU.SI/"
       },
       "chart": {
         "currency": "USD",
-        "regularMarketPrice": 0.033,
-        "regularMarketTime": 1797393146,
+        "regularMarketPrice": 0.034,
+        "regularMarketTime": 1797411856,
         "fiftyTwoWeekHigh": 0.075,
         "fiftyTwoWeekLow": 0.03,
         "longName": "Manulife US Real Estate Investment Trust",
@@ -10375,12 +10375,12 @@
         "fiveYearAvgDividendYield": 0.0787,
         "exDividendDate": 1676505600,
         "payoutRatio": 0.9518,
-        "marketCap": 58626656,
-        "priceToBook": 0.16666667,
+        "marketCap": 60403228,
+        "priceToBook": 0.17171718,
         "bookValue": 0.198,
         "trailingPE": null,
-        "forwardPE": 2.3571427,
-        "priceToSalesTrailing12Months": 0.569003,
+        "forwardPE": 2.4285715,
+        "priceToSalesTrailing12Months": 0.5862456,
         "beta": 1.212,
         "fiftyTwoWeekHigh": 0.075,
         "fiftyTwoWeekLow": 0.03,
@@ -10397,7 +10397,7 @@
     {
       "ticker": "OXMU",
       "name": "Prime US REIT",
-      "fetched_at": "2026-12-16T04:53:53.570Z",
+      "fetched_at": "2026-12-16T20:06:05.284Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/OXMU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/OXMU.SI/"
@@ -10405,7 +10405,7 @@
       "chart": {
         "currency": "USD",
         "regularMarketPrice": 0.095,
-        "regularMarketTime": 1797393180,
+        "regularMarketTime": 1797410715,
         "fiftyTwoWeekHigh": 0.23,
         "fiftyTwoWeekLow": 0.094,
         "longName": "Prime US REIT",
@@ -10685,7 +10685,7 @@
     {
       "ticker": "ODBU",
       "name": "United Hampshire US REIT",
-      "fetched_at": "2026-12-16T04:53:53.607Z",
+      "fetched_at": "2026-12-16T20:06:05.286Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/ODBU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/ODBU.SI/"
@@ -10693,7 +10693,7 @@
       "chart": {
         "currency": "USD",
         "regularMarketPrice": 0.43,
-        "regularMarketTime": 1797325951,
+        "regularMarketTime": 1797411595,
         "fiftyTwoWeekHigh": 0.57,
         "fiftyTwoWeekLow": 0.415,
         "longName": "United Hampshire US Real Estate Investment Trust",
@@ -10973,7 +10973,7 @@
     {
       "ticker": "XZL",
       "name": "Acrophyte Hospitality Trust",
-      "fetched_at": "2026-12-16T04:53:53.616Z",
+      "fetched_at": "2026-12-16T20:06:05.287Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/XZL.SI",
         "quote_summary": "https://finance.yahoo.com/quote/XZL.SI/"
