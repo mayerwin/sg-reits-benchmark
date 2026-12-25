@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T17:29:23.426Z",
+    "generated_at": "2026-12-25T17:27:02.556Z",
     "master_validated": "2026-10-26",
-    "yahoo_generated_at": "2026-12-24T17:29:21.352Z",
+    "yahoo_generated_at": "2026-12-25T17:27:00.562Z",
     "fx": {
       "SGD": 1,
-      "USD": 1.2983,
-      "EUR": 1.3902,
-      "GBP": 1.6611
+      "USD": 1.2987,
+      "EUR": 1.3891,
+      "GBP": 1.6613
     },
     "facts_groups_present": [
       "reit_facts_group1.json",
@@ -34,8 +34,8 @@
       "market_cap": 17902329856,
       "fifty_two_week_high": 2.57,
       "fifty_two_week_low": 2.16,
-      "fifty_day_avg": 2.2726,
-      "two_hundred_day_avg": 2.3324,
+      "fifty_day_avg": 2.2738,
+      "two_hundred_day_avg": 2.33205,
       "shares_outstanding": 7886488409,
       "price_series": [
         {
@@ -282,15 +282,15 @@
       "quote_time": 1798085180,
       "beta": 0.5,
       "distribution_yield_ttm": 0.05277533039647577,
-      "yahoo_dividend_yield": 0.026600001,
+      "yahoo_dividend_yield": 0.026500002,
       "dpu_ttm_cents": 11.98,
       "dpu_last_period_cents": 6.02,
       "dpu_currency": "SGD",
       "payout_ratio": 0.96349996,
       "ex_dividend_date": 1787097600,
-      "five_year_avg_div_yield": 0.0432,
+      "five_year_avg_div_yield": 0.0431,
       "forward_dpu_guidance": "No numeric DPU guidance. Manager (12 Aug 2026): Gallileo lease commencement, the Paragon acquisition (completed 1 Jul 2026, S$3.9B agreed value) and continued positive rental reversions, together with lower financing costs, \"provide greater income visibility and support a strong growth outlook\". Asia Square Tower 2 divestment (~S$2.45B net proceeds, 3.0% exit yield) completed 17 Sep 2026. Tampines Mall AEI completing 3Q 2026; Lot One AEI 1Q 2027; Plaza Singapura/Atrium AEI 4Q 2028. 3Q 2026 business update not yet released as at 26 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": -0.02617532939647577,
+      "yield_gap_yahoo_vs_manager": -0.02627532839647577,
       "forward_yield_run_rate": 0.05303964757709251,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -427,7 +427,7 @@
         "composite": 90
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.353Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.562Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -444,8 +444,8 @@
       "market_cap": 10750322688,
       "fifty_two_week_high": 2.92,
       "fifty_two_week_low": 2.03,
-      "fifty_day_avg": 2.157,
-      "two_hundred_day_avg": 2.3877,
+      "fifty_day_avg": 2.1568,
+      "two_hundred_day_avg": 2.38575,
       "shares_outstanding": 5000149821,
       "price_series": [
         {
@@ -692,7 +692,7 @@
       "quote_time": 1798085094,
       "beta": 0.539,
       "distribution_yield_ttm": 0.0698139534883721,
-      "yahoo_dividend_yield": 0.0701,
+      "yahoo_dividend_yield": 0.0698,
       "dpu_ttm_cents": 15.01,
       "dpu_last_period_cents": 7.482,
       "dpu_currency": "SGD",
@@ -700,7 +700,7 @@
       "ex_dividend_date": 1786579200,
       "five_year_avg_div_yield": 0.045599999999999995,
       "forward_dpu_guidance": "No numeric DPU guidance. Manager expects FY2026 average rental reversions to remain positive in the high single-digit range; two more Singapore acquisitions in 2H 2026 (both completed Aug 2026); ~S$0.6B acquisitions announced for 2H 2026; proposed divestment of Kim Chuan Telecommunications Complex at a 32% premium to valuation. S$900M equity fund raising in 1H 2026 lowered gearing to 39.7% (from 42.0% at 31 Mar 2026). ~9.6% of GRI due for renewal in rest of FY2026. 3Q 2026 business update not yet released as at 26 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": 0.00028604651162789096,
+      "yield_gap_yahoo_vs_manager": -0.00001395348837210375,
       "forward_yield_run_rate": 0.0696,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -839,7 +839,7 @@
         "composite": 74
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.353Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.562Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -856,8 +856,8 @@
       "market_cap": 3215948032,
       "fifty_two_week_high": 0.99,
       "fifty_two_week_low": 0.785,
-      "fifty_day_avg": 0.8193,
-      "two_hundred_day_avg": 0.8658,
+      "fifty_day_avg": 0.8195,
+      "two_hundred_day_avg": 0.86545,
       "shares_outstanding": 3851435000,
       "price_series": [
         {
@@ -1104,7 +1104,7 @@
       "quote_time": 1798085094,
       "beta": 0.525,
       "distribution_yield_ttm": 0.0731497005988024,
-      "yahoo_dividend_yield": 0.0736,
+      "yahoo_dividend_yield": 0.0732,
       "dpu_ttm_cents": 6.108,
       "dpu_last_period_cents": 2.532,
       "dpu_currency": "SGD",
@@ -1112,7 +1112,7 @@
       "ex_dividend_date": 1785801600,
       "five_year_avg_div_yield": 0.0528,
       "forward_dpu_guidance": "Managers \"remain committed to delivering stable distributions\", supported by operating performance and distribution of non-periodic and/or divestment gains where appropriate; core distribution income impacted by transitional factors (acquisition/divestment timing, AEIs, FX, one-off tax). Somerset Clarke Quay Singapore expected to contribute from early 2027. No numeric guidance. 3Q 2026 business update not yet released as at 26 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": 0.00045029940119760414,
+      "yield_gap_yahoo_vs_manager": 0.000050299401197606564,
       "forward_yield_run_rate": 0.060646706586826346,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -1245,7 +1245,7 @@
         "composite": 82
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.354Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.563Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -1262,8 +1262,8 @@
       "market_cap": 1010361344,
       "fifty_two_week_high": 0.81,
       "fifty_two_week_low": 0.505,
-      "fifty_day_avg": 0.5868,
-      "two_hundred_day_avg": 0.63355,
+      "fifty_day_avg": 0.5861,
+      "two_hundred_day_avg": 0.633225,
       "shares_outstanding": 1757150191,
       "price_series": [
         {
@@ -1660,7 +1660,7 @@
         "composite": 71
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.355Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.564Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -1677,8 +1677,8 @@
       "market_cap": 1386854144,
       "fifty_two_week_high": 1.32,
       "fifty_two_week_low": 0.83,
-      "fifty_day_avg": 0.8827,
-      "two_hundred_day_avg": 0.97725,
+      "fifty_day_avg": 0.8835,
+      "two_hundred_day_avg": 0.9769,
       "shares_outstanding": 1491240968,
       "price_series": [
         {
@@ -1925,7 +1925,7 @@
       "quote_time": 1798085094,
       "beta": 0.658,
       "distribution_yield_ttm": 0.08494623655913978,
-      "yahoo_dividend_yield": 0.0554,
+      "yahoo_dividend_yield": 0.0551,
       "dpu_ttm_cents": 7.9,
       "dpu_last_period_cents": 4,
       "dpu_currency": "SGD",
@@ -1933,7 +1933,7 @@
       "ex_dividend_date": 1786924800,
       "five_year_avg_div_yield": 0.0665,
       "forward_dpu_guidance": "No quantitative DPU guidance. Distribution policy 90% of income available for distribution. Onshore INR term loan drawn Jul 2026 (INR5.5bn) expected to give 1.6% DPU accretion on FY2025 DPU basis; full income from DC Navi Mumbai T1 from Aug 2026; forward-purchase pipeline (aVance 5 and aVance A1 Hyderabad completed). INR/SGD translation remains the key swing factor.",
-      "yield_gap_yahoo_vs_manager": -0.029546236559139787,
+      "yield_gap_yahoo_vs_manager": -0.02984623655913978,
       "forward_yield_run_rate": 0.08602150537634408,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -2075,7 +2075,7 @@
         "composite": 77
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.530Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.743Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -2092,8 +2092,8 @@
       "market_cap": 5251871744,
       "fifty_two_week_high": 1.37,
       "fifty_two_week_low": 0.965,
-      "fifty_day_avg": 1.0517,
-      "two_hundred_day_avg": 1.150725,
+      "fifty_day_avg": 1.0505,
+      "two_hundred_day_avg": 1.149725,
       "shares_outstanding": 5148894098,
       "price_series": [
         {
@@ -2491,7 +2491,7 @@
         "composite": 77
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.576Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.772Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -2508,8 +2508,8 @@
       "market_cap": 4742117376,
       "fifty_two_week_high": 2.13,
       "fifty_two_week_low": 1.56,
-      "fifty_day_avg": 1.6868,
-      "two_hundred_day_avg": 1.8761,
+      "fifty_day_avg": 1.6838,
+      "two_hundred_day_avg": 1.87455,
       "shares_outstanding": 2856697444,
       "price_series": [
         {
@@ -2756,7 +2756,7 @@
       "quote_time": 1798085094,
       "beta": 0.366,
       "distribution_yield_ttm": 0.07560240963855422,
-      "yahoo_dividend_yield": 0.0748,
+      "yahoo_dividend_yield": 0.0743,
       "dpu_ttm_cents": 12.55,
       "dpu_last_period_cents": 3.11,
       "dpu_currency": "SGD",
@@ -2764,7 +2764,7 @@
       "ex_dividend_date": 1793664000,
       "five_year_avg_div_yield": 0.054900000000000004,
       "forward_dpu_guidance": "Manager (23 Jul 2026): confirmed non-renewal of leases within the North American Portfolio in FY26/27 and higher borrowing cost from repricing of maturing interest rate swaps expected to affect near-term performance; targeted North America divestments of S$500-600M; continued leasing focus in NA. No numeric guidance. 2Q FY26/27 results due after market on 27 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": -0.0008024096385542134,
+      "yield_gap_yahoo_vs_manager": -0.0013024096385542139,
       "forward_yield_run_rate": 0.07493975903614458,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -2901,7 +2901,7 @@
         "composite": 78
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.607Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.796Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -2918,8 +2918,8 @@
       "market_cap": 5979332608,
       "fifty_two_week_high": 1.49,
       "fifty_two_week_low": 1.07,
-      "fifty_day_avg": 1.1298,
-      "two_hundred_day_avg": 1.24865,
+      "fifty_day_avg": 1.129,
+      "two_hundred_day_avg": 1.2475,
       "shares_outstanding": 5291444691,
       "price_series": [
         {
@@ -3310,7 +3310,7 @@
         "composite": 74
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.638Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.799Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -3327,8 +3327,8 @@
       "market_cap": 4144341248,
       "fifty_two_week_high": 1.01,
       "fifty_two_week_low": 0.78,
-      "fifty_day_avg": 0.8119,
-      "two_hundred_day_avg": 0.862425,
+      "fifty_day_avg": 0.8117,
+      "two_hundred_day_avg": 0.862,
       "shares_outstanding": 4993182215,
       "price_series": [
         {
@@ -3575,15 +3575,15 @@
       "quote_time": 1798085094,
       "beta": 0.389,
       "distribution_yield_ttm": 0.06168674698795181,
-      "yahoo_dividend_yield": 0.042600002,
+      "yahoo_dividend_yield": 0.042,
       "dpu_ttm_cents": 5.12,
       "dpu_last_period_cents": 2.61,
       "dpu_currency": "SGD",
       "payout_ratio": 0.46130002,
       "ex_dividend_date": 1785888000,
-      "five_year_avg_div_yield": 0.055999999999999994,
+      "five_year_avg_div_yield": 0.056100000000000004,
       "forward_dpu_guidance": "No numeric DPU guidance. Post-period: KR Ginza II divested (JPY11.52B, completed Aug 2026); T Tower Seoul to be divested at KRW348.8B (7.4% above valuation, 4Q 2026), with up to S$25M of proceeds for unit buybacks after the 3Q update; 20 Oct 2026 proposed acquisition of 51% of Keppel South Central from sponsor Keppel at S$626.2M (4.3% initial yield, +2.01% pro forma DPU accretion, supported by a guaranteed S$2.23M/month income arrangement for up to 5 years as the building was ~60% committed at 15 Oct 2026; IPT requiring EGM in 4Q 2026). 3Q 2026 business update scheduled 28 Oct 2026.",
-      "yield_gap_yahoo_vs_manager": -0.019086744987951813,
+      "yield_gap_yahoo_vs_manager": -0.01968674698795181,
       "forward_yield_run_rate": 0.06289156626506023,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -3721,7 +3721,7 @@
         "composite": 82
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.710Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.939Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -3739,7 +3739,7 @@
       "fifty_two_week_high": 2.42,
       "fifty_two_week_low": 1.95,
       "fifty_day_avg": 2.0792,
-      "two_hundred_day_avg": 2.2033,
+      "two_hundred_day_avg": 2.20235,
       "shares_outstanding": 2752201363,
       "price_series": [
         {
@@ -3986,7 +3986,7 @@
       "quote_time": 1798085160,
       "beta": 0.861,
       "distribution_yield_ttm": 0.054502415458937206,
-      "yahoo_dividend_yield": 0.0387,
+      "yahoo_dividend_yield": 0.0385,
       "dpu_ttm_cents": 11.282,
       "dpu_last_period_cents": 2.857,
       "dpu_currency": "SGD",
@@ -3994,7 +3994,7 @@
       "ex_dividend_date": 1788825600,
       "five_year_avg_div_yield": 0.04019999999999999,
       "forward_dpu_guidance": "No numeric DPU guidance. 3Q 2026 update (23 Oct 2026): 9M 2026 DPU +11.7% YoY; Tokyo DC 4 & 5 acquisition (+2.0% DPU accretion, in-place rents >30% under-rented) completed 1 Oct 2026, partly funded by ~S$625M private placement (~3.4x covered); Gore Hill DC revenue to more than double when new contracts start end-2026; KDC SGP 8 AEI 2H 2027. Watch items: Guangdong DCs master tenant rent uncollected with loss allowances recognised; Cardiff DC vacant since Jun 2026 contract expiry; macro: Middle East energy prices, rates may rise further.",
-      "yield_gap_yahoo_vs_manager": -0.015802415458937208,
+      "yield_gap_yahoo_vs_manager": -0.016002415458937207,
       "forward_yield_run_rate": null,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -4138,7 +4138,7 @@
         "composite": 81
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.762Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.958Z",
       "facts_fetched_at": "2026-10-26T13:05:00+08:00"
     },
     {
@@ -4155,8 +4155,8 @@
       "market_cap": 136822976,
       "fifty_two_week_high": 0.26,
       "fifty_two_week_low": 0.125,
-      "fifty_day_avg": 0.1393,
-      "two_hundred_day_avg": 0.16969,
+      "fifty_day_avg": 0.13902,
+      "two_hundred_day_avg": 0.16937,
       "shares_outstanding": 1044450254,
       "price_series": [
         {
@@ -4553,7 +4553,7 @@
         "composite": 63
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.785Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.960Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -4570,8 +4570,8 @@
       "market_cap": 4317563904,
       "fifty_two_week_high": 2.37,
       "fifty_two_week_low": 2.03,
-      "fifty_day_avg": 2.1048,
-      "two_hundred_day_avg": 2.1872,
+      "fifty_day_avg": 2.1054,
+      "two_hundred_day_avg": 2.1867,
       "shares_outstanding": 2046238859,
       "price_series": [
         {
@@ -4818,7 +4818,7 @@
       "quote_time": 1798085160,
       "beta": 0.318,
       "distribution_yield_ttm": 0.05853080568720379,
-      "yahoo_dividend_yield": 0.0592,
+      "yahoo_dividend_yield": 0.0589,
       "dpu_ttm_cents": 12.35,
       "dpu_last_period_cents": 6.214,
       "dpu_currency": "SGD",
@@ -4826,7 +4826,7 @@
       "ex_dividend_date": 1793232000,
       "five_year_avg_div_yield": 0.0535,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": 0.0006691943127962105,
+      "yield_gap_yahoo_vs_manager": 0.00036919431279620885,
       "forward_yield_run_rate": 0.05890047393364929,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -4967,7 +4967,7 @@
         "composite": 84
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.826Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:00.979Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -4984,8 +4984,8 @@
       "market_cap": 3019903232,
       "fifty_two_week_high": 1.05,
       "fifty_two_week_low": 0.745,
-      "fifty_day_avg": 0.8429,
-      "two_hundred_day_avg": 0.920675,
+      "fifty_day_avg": 0.841,
+      "two_hundred_day_avg": 0.919925,
       "shares_outstanding": 3822662070,
       "price_series": [
         {
@@ -5232,7 +5232,7 @@
       "quote_time": 1798085160,
       "beta": 0.683,
       "distribution_yield_ttm": 0.07468354430379746,
-      "yahoo_dividend_yield": 0.0752,
+      "yahoo_dividend_yield": 0.0747,
       "dpu_ttm_cents": 5.9,
       "dpu_last_period_cents": 2.95,
       "dpu_currency": "SGD",
@@ -5240,7 +5240,7 @@
       "ex_dividend_date": 1794960000,
       "five_year_avg_div_yield": 0.0575,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": 0.0005164556962025391,
+      "yield_gap_yahoo_vs_manager": 0.000016455696202538617,
       "forward_yield_run_rate": 0.07468354430379746,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -5386,7 +5386,7 @@
         "composite": 83
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.880Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.109Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -5403,8 +5403,8 @@
       "market_cap": 3757403904,
       "fifty_two_week_high": 1.58,
       "fifty_two_week_low": 1.2,
-      "fifty_day_avg": 1.3118,
-      "two_hundred_day_avg": 1.41975,
+      "fifty_day_avg": 1.3102,
+      "two_hundred_day_avg": 1.41925,
       "shares_outstanding": 2958585829,
       "price_series": [
         {
@@ -5651,7 +5651,7 @@
       "quote_time": 1798085661,
       "beta": 0.281,
       "distribution_yield_ttm": 0.0634251968503937,
-      "yahoo_dividend_yield": 0.064,
+      "yahoo_dividend_yield": 0.0635,
       "dpu_ttm_cents": 8.055,
       "dpu_last_period_cents": 2.017,
       "dpu_currency": "SGD",
@@ -5659,7 +5659,7 @@
       "ex_dividend_date": 1793232000,
       "five_year_avg_div_yield": 0.0562,
       "forward_dpu_guidance": "SG Office full-year FY2026 rent reversion expected 5%-10%; Suntec City Mall ~10%; Suntec Convention stable in 2026 with growth expected in 2027; Australia stable; The Minster Building expected fully occupied by end-2026",
-      "yield_gap_yahoo_vs_manager": 0.0005748031496062983,
+      "yield_gap_yahoo_vs_manager": 0.00007480314960629786,
       "forward_yield_run_rate": 0.06352755905511812,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -5803,7 +5803,7 @@
         "composite": 71
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.945Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.119Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -5820,8 +5820,8 @@
       "market_cap": 2643651584,
       "fifty_two_week_high": 4.31,
       "fifty_two_week_low": 3.84,
-      "fifty_day_avg": 3.9854,
-      "two_hundred_day_avg": 4.0334,
+      "fifty_day_avg": 3.9864,
+      "two_hundred_day_avg": 4.0337,
       "shares_outstanding": 652753501,
       "price_series": [
         {
@@ -6068,15 +6068,15 @@
       "quote_time": 1798085094,
       "beta": 0.37,
       "distribution_yield_ttm": 0.040518518518518516,
-      "yahoo_dividend_yield": 0.040599998,
+      "yahoo_dividend_yield": 0.0405,
       "dpu_ttm_cents": 16.41,
       "dpu_last_period_cents": 8.77,
       "dpu_currency": "SGD",
       "payout_ratio": 0.6041,
       "ex_dividend_date": 1786492800,
-      "five_year_avg_div_yield": 0.0348,
+      "five_year_avg_div_yield": 0.0349,
       "forward_dpu_guidance": "Singapore hospital minimum rent steps up to S$99.1M in FY2026 under the Annual Rent Review Formula (+ potential revenue-sharing upside, S$0.8M recognised for Q1 2026 to be distributed in 2H 2026); France step-up leases; DPU-accretive EUR38.8M France nursing-home acquisition (completion expected Dec 2026). No quantitative DPU figure.",
-      "yield_gap_yahoo_vs_manager": 0.00008147948148148204,
+      "yield_gap_yahoo_vs_manager": -0.000018518518518514937,
       "forward_yield_run_rate": 0.04330864197530864,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -6220,7 +6220,7 @@
         "composite": 90
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.950Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.129Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -6240,8 +6240,8 @@
       "market_cap": 1135041152,
       "fifty_two_week_high": 2.6,
       "fifty_two_week_low": 1.98,
-      "fifty_day_avg": 2.0534,
-      "two_hundred_day_avg": 2.2231,
+      "fifty_day_avg": 2.0512,
+      "two_hundred_day_avg": 2.2216,
       "shares_outstanding": 0,
       "price_series": [
         {
@@ -6487,7 +6487,7 @@
       ],
       "quote_time": 1798083034,
       "beta": 0.53,
-      "distribution_yield_ttm": 0.0927648801980198,
+      "distribution_yield_ttm": 0.09269147970297029,
       "yahoo_dividend_yield": 0.0979,
       "dpu_ttm_cents": 13.479,
       "dpu_last_period_cents": 6.642,
@@ -6496,9 +6496,9 @@
       "ex_dividend_date": 1787184000,
       "five_year_avg_div_yield": null,
       "forward_dpu_guidance": "Board reaffirmed FY2026 DPS expected to be broadly in line with FY2025 (13.39 euro cents), barring unforeseen circumstances. Proposed internalisation of managers/platform (announced 28 Sep 2026, subject to EGM and approvals) expected to increase pro forma FY2025 DPS by 5.9%; SWI Group to subscribe 40m new securities at €2.00. Target 80+% logistics/light industrial/data centre exposure by 2028.",
-      "yield_gap_yahoo_vs_manager": 0.005135119801980198,
-      "forward_yield_run_rate": 0.09142285544554457,
-      "forward_yield_guidance": 0.09215236633663368,
+      "yield_gap_yahoo_vs_manager": 0.0052085202970297145,
+      "forward_yield_run_rate": 0.09135051683168317,
+      "forward_yield_guidance": 0.09207945049504951,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 13.39,
@@ -6517,7 +6517,7 @@
       "property_yield_pct": 5.98,
       "nav_per_unit": 2.02,
       "nav_currency": "EUR",
-      "p_nav": 0.7193209610128039,
+      "p_nav": 0.7198905766323519,
       "p_nav_source": "manager_nav",
       "trailing_pe": 12.625,
       "occupancy_pct": 93.7,
@@ -6642,7 +6642,7 @@
         "composite": 75
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:21.991Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.204Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -6659,8 +6659,8 @@
       "market_cap": 1914245376,
       "fifty_two_week_high": 0.39,
       "fifty_two_week_low": 0.33,
-      "fifty_day_avg": 0.3396,
-      "two_hundred_day_avg": 0.351925,
+      "fifty_day_avg": 0.3397,
+      "two_hundred_day_avg": 0.35185,
       "shares_outstanding": 5548537563,
       "price_series": [
         {
@@ -6907,7 +6907,7 @@
       "quote_time": 1798085190,
       "beta": 0.687,
       "distribution_yield_ttm": 0.0727536231884058,
-      "yahoo_dividend_yield": 0.0738,
+      "yahoo_dividend_yield": 0.0728,
       "dpu_ttm_cents": 2.51,
       "dpu_last_period_cents": 1.26,
       "dpu_currency": "SGD",
@@ -6915,7 +6915,7 @@
       "ex_dividend_date": 1785283200,
       "five_year_avg_div_yield": 0.06860000000000001,
       "forward_dpu_guidance": "Additional ~50% of 180 George Street expected +3.2% DPU accretive (pro forma 1H2026); S$20M special distribution from CPCA proceeds paid evenly over two years from FY2027; -25bps rates = +0.03c DPU. Office reversions expected to stay positive but SG office occupancy to moderate near term.",
-      "yield_gap_yahoo_vs_manager": 0.0010463768115942101,
+      "yield_gap_yahoo_vs_manager": 0.000046376811594209255,
       "forward_yield_run_rate": 0.07304347826086957,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -7058,7 +7058,7 @@
         "composite": 74
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.051Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.269Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -7075,8 +7075,8 @@
       "market_cap": 1082192256,
       "fifty_two_week_high": 0.6,
       "fifty_two_week_low": 0.45,
-      "fifty_day_avg": 0.4806,
-      "two_hundred_day_avg": 0.523875,
+      "fifty_day_avg": 0.4799,
+      "two_hundred_day_avg": 0.523475,
       "shares_outstanding": 2327295313,
       "price_series": [
         {
@@ -7476,7 +7476,7 @@
         "composite": 82
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.117Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.290Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -7493,8 +7493,8 @@
       "market_cap": 2010093056,
       "fifty_two_week_high": 0.66,
       "fifty_two_week_low": 0.515,
-      "fifty_day_avg": 0.5483,
-      "two_hundred_day_avg": 0.5595,
+      "fifty_day_avg": 0.5494,
+      "two_hundred_day_avg": 0.559675,
       "shares_outstanding": 3378307685,
       "price_series": [
         {
@@ -7741,15 +7741,15 @@
       "quote_time": 1798085094,
       "beta": 0.618,
       "distribution_yield_ttm": 0.06218487394957984,
-      "yahoo_dividend_yield": 0.040599998,
+      "yahoo_dividend_yield": 0.0399,
       "dpu_ttm_cents": 3.7,
       "dpu_last_period_cents": 1.85,
       "dpu_currency": "SGD",
       "payout_ratio": 0.97580004,
       "ex_dividend_date": 1786406400,
-      "five_year_avg_div_yield": 0.0636,
+      "five_year_avg_div_yield": 0.0635,
       "forward_dpu_guidance": "Manager targets further DPU growth in FY2027 from the enlarged Singapore retail portfolio; PLQ Mall ~16,000 sq ft reconfiguration to complete by end-2026; lease up Milan Building 3 and evaluate its divestment. No quantitative figure.",
-      "yield_gap_yahoo_vs_manager": -0.021584875949579842,
+      "yield_gap_yahoo_vs_manager": -0.022284873949579842,
       "forward_yield_run_rate": 0.06218487394957984,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -7892,7 +7892,7 @@
         "composite": 77
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.130Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.303Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -7909,8 +7909,8 @@
       "market_cap": 1664598912,
       "fifty_two_week_high": 2.82,
       "fifty_two_week_low": 1.85,
-      "fifty_day_avg": 1.9864,
-      "two_hundred_day_avg": 2.24785,
+      "fifty_day_avg": 1.9868,
+      "two_hundred_day_avg": 2.24625,
       "shares_outstanding": 808057707,
       "price_series": [
         {
@@ -8157,7 +8157,7 @@
       "quote_time": 1798085254,
       "beta": 0.613,
       "distribution_yield_ttm": 0.10769417475728155,
-      "yahoo_dividend_yield": 0.1093,
+      "yahoo_dividend_yield": 0.107700005,
       "dpu_ttm_cents": 22.185,
       "dpu_last_period_cents": 11.51,
       "dpu_currency": "SGD",
@@ -8165,7 +8165,7 @@
       "ex_dividend_date": 1785801600,
       "five_year_avg_div_yield": 0.0703,
       "forward_dpu_guidance": "Core DPU expected to continue growing with improved portfolio quality (completed AEIs incl. 29 Tai Seng St, higher occupancy, positive reversions, in-built escalations); Melbourne logistics acquisitions +5.1% DPU accretive; loan margins c.30bps lower on refinancing",
-      "yield_gap_yahoo_vs_manager": 0.0016058252427184477,
+      "yield_gap_yahoo_vs_manager": 0.000005830242718454781,
       "forward_yield_run_rate": 0.11174757281553398,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -8309,7 +8309,7 @@
         "composite": 70
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.148Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.360Z",
       "facts_fetched_at": "2026-10-26T05:04:19Z"
     },
     {
@@ -8326,8 +8326,8 @@
       "market_cap": 1101021312,
       "fifty_two_week_high": 1.67,
       "fifty_two_week_low": 1.27,
-      "fifty_day_avg": 1.3442,
-      "two_hundred_day_avg": 1.47565,
+      "fifty_day_avg": 1.343,
+      "two_hundred_day_avg": 1.4753,
       "shares_outstanding": 827835602,
       "price_series": [
         {
@@ -8721,7 +8721,7 @@
         "composite": 76
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.217Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.431Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -8738,8 +8738,8 @@
       "market_cap": 963323776,
       "fifty_two_week_high": 0.885,
       "fifty_two_week_low": 0.605,
-      "fifty_day_avg": 0.6657885,
-      "two_hundred_day_avg": 0.7484971,
+      "fifty_day_avg": 0.66468847,
+      "two_hundred_day_avg": 0.74762213,
       "shares_outstanding": 1517045317,
       "price_series": [
         {
@@ -8986,7 +8986,7 @@
       "quote_time": 1798085094,
       "beta": 0.469,
       "distribution_yield_ttm": 0.07826771653543306,
-      "yahoo_dividend_yield": 0.0784,
+      "yahoo_dividend_yield": 0.077800006,
       "dpu_ttm_cents": 4.97,
       "dpu_last_period_cents": 2.15,
       "dpu_currency": "SGD",
@@ -8994,7 +8994,7 @@
       "ex_dividend_date": 1785974400,
       "five_year_avg_div_yield": 0.0526,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": 0.0001322834645669374,
+      "yield_gap_yahoo_vs_manager": -0.0004677105354330552,
       "forward_yield_run_rate": 0.06771653543307087,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -9126,7 +9126,7 @@
         "composite": 68
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.282Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.451Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -9143,8 +9143,8 @@
       "market_cap": 998199872,
       "fifty_two_week_high": 0.625,
       "fifty_two_week_low": 0.45,
-      "fifty_day_avg": 0.4932,
-      "two_hundred_day_avg": 0.54585,
+      "fifty_day_avg": 0.4929,
+      "two_hundred_day_avg": 0.5454,
       "shares_outstanding": 2058144000,
       "price_series": [
         {
@@ -9391,7 +9391,7 @@
       "quote_time": 1798085094,
       "beta": 0.477,
       "distribution_yield_ttm": 0.07319587628865978,
-      "yahoo_dividend_yield": 0.0679,
+      "yahoo_dividend_yield": 0.0672,
       "dpu_ttm_cents": 3.55,
       "dpu_last_period_cents": 1.63,
       "dpu_currency": "SGD",
@@ -9399,7 +9399,7 @@
       "ex_dividend_date": 1785974400,
       "five_year_avg_div_yield": 0.057999999999999996,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": -0.0052958762886597816,
+      "yield_gap_yahoo_vs_manager": -0.005995876288659788,
       "forward_yield_run_rate": 0.06721649484536082,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -9532,7 +9532,7 @@
         "composite": 81
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.302Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.463Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -9549,8 +9549,8 @@
       "market_cap": 780379328,
       "fifty_two_week_high": 0.72,
       "fifty_two_week_low": 0.585,
-      "fifty_day_avg": 0.6037,
-      "two_hundred_day_avg": 0.649725,
+      "fifty_day_avg": 0.604,
+      "two_hundred_day_avg": 0.649425,
       "shares_outstanding": 1268909435,
       "price_series": [
         {
@@ -9797,7 +9797,7 @@
       "quote_time": 1798085094,
       "beta": 0.537,
       "distribution_yield_ttm": 0.10486178861788617,
-      "yahoo_dividend_yield": 0.1104,
+      "yahoo_dividend_yield": 0.1095,
       "dpu_ttm_cents": 6.449,
       "dpu_last_period_cents": 3.366,
       "dpu_currency": "SGD",
@@ -9805,7 +9805,7 @@
       "ex_dividend_date": 1788998400,
       "five_year_avg_div_yield": 0.08960000000000001,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": 0.005538211382113828,
+      "yield_gap_yahoo_vs_manager": 0.00463821138211383,
       "forward_yield_run_rate": 0.10946341463414636,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -9943,7 +9943,7 @@
         "composite": 81
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.319Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.519Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -9960,8 +9960,8 @@
       "market_cap": 1748446208,
       "fifty_two_week_high": 1.2,
       "fifty_two_week_low": 0.99,
-      "fifty_day_avg": 1.0327,
-      "two_hundred_day_avg": 1.083975,
+      "fifty_day_avg": 1.0323,
+      "two_hundred_day_avg": 1.083775,
       "shares_outstanding": 1731134844,
       "price_series": [
         {
@@ -10350,7 +10350,7 @@
         "composite": 92
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.458Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.596Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -10367,8 +10367,8 @@
       "market_cap": 952904064,
       "fifty_two_week_high": 1.06,
       "fifty_two_week_low": 0.845,
-      "fifty_day_avg": 0.897,
-      "two_hundred_day_avg": 0.93455,
+      "fifty_day_avg": 0.8979,
+      "two_hundred_day_avg": 0.9343,
       "shares_outstanding": 1041425228,
       "price_series": [
         {
@@ -10615,7 +10615,7 @@
       "quote_time": 1798085094,
       "beta": null,
       "distribution_yield_ttm": null,
-      "yahoo_dividend_yield": 0.1086,
+      "yahoo_dividend_yield": 0.108,
       "dpu_ttm_cents": null,
       "dpu_last_period_cents": 5.56,
       "dpu_currency": "USD",
@@ -10625,7 +10625,7 @@
       "forward_dpu_guidance": null,
       "yield_gap_yahoo_vs_manager": null,
       "forward_yield_run_rate": null,
-      "forward_yield_guidance": 0.0819672131147541,
+      "forward_yield_guidance": 0.08196721311475409,
       "dpu_ttm_is_stub": true,
       "distribution_frequency": 2,
       "forecast_dpu_cents": 7.5,
@@ -10763,7 +10763,7 @@
         "composite": 76
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.480Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.617Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -10780,8 +10780,8 @@
       "market_cap": 566437760,
       "fifty_two_week_high": 0.575,
       "fifty_two_week_low": 0.41,
-      "fifty_day_avg": 0.4358,
-      "two_hundred_day_avg": 0.479525,
+      "fifty_day_avg": 0.4359,
+      "two_hundred_day_avg": 0.479275,
       "shares_outstanding": 1272893814,
       "price_series": [
         {
@@ -11027,7 +11027,7 @@
       ],
       "quote_time": 1798085094,
       "beta": 0.926,
-      "distribution_yield_ttm": 0.0808988764044944,
+      "distribution_yield_ttm": 0.08089887640449439,
       "yahoo_dividend_yield": 0.0809,
       "dpu_ttm_cents": 3.6,
       "dpu_last_period_cents": 1.8,
@@ -11036,8 +11036,8 @@
       "ex_dividend_date": 1785888000,
       "five_year_avg_div_yield": 0.052000000000000005,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": 0.000001123595505594932,
-      "forward_yield_run_rate": 0.0808988764044944,
+      "yield_gap_yahoo_vs_manager": 0.0000011235955056088098,
+      "forward_yield_run_rate": 0.08089887640449439,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -11057,7 +11057,7 @@
       "property_yield_pct": 4.53,
       "nav_per_unit": 0.79,
       "nav_currency": "USD",
-      "p_nav": 0.5632911392405062,
+      "p_nav": 0.5632911392405063,
       "p_nav_source": "manager_nav",
       "trailing_pe": 14.833333,
       "occupancy_pct": 97.3,
@@ -11174,7 +11174,7 @@
         "composite": 80
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.514Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.633Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -11191,8 +11191,8 @@
       "market_cap": 298375808,
       "fifty_two_week_high": 0.57,
       "fifty_two_week_low": 0.38,
-      "fifty_day_avg": 0.4139,
-      "two_hundred_day_avg": 0.451975,
+      "fifty_day_avg": 0.4146,
+      "two_hundred_day_avg": 0.451525,
       "shares_outstanding": 702060754,
       "price_series": [
         {
@@ -11439,7 +11439,7 @@
       "quote_time": 1798084761,
       "beta": 0.779,
       "distribution_yield_ttm": 0.09200000000000001,
-      "yahoo_dividend_yield": 0.0877,
+      "yahoo_dividend_yield": 0.0856,
       "dpu_ttm_cents": 3.91,
       "dpu_last_period_cents": 1.82,
       "dpu_currency": "SGD",
@@ -11447,7 +11447,7 @@
       "ex_dividend_date": 1786579200,
       "five_year_avg_div_yield": 0.07980000000000001,
       "forward_dpu_guidance": null,
-      "yield_gap_yahoo_vs_manager": -0.004300000000000012,
+      "yield_gap_yahoo_vs_manager": -0.006400000000000017,
       "forward_yield_run_rate": 0.08564705882352942,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -11586,7 +11586,7 @@
         "composite": 72
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.571Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.676Z",
       "facts_fetched_at": "2026-10-26T12:56:26+08:00"
     },
     {
@@ -11603,8 +11603,8 @@
       "market_cap": 1006147520,
       "fifty_two_week_high": 0.855,
       "fifty_two_week_low": 0.71,
-      "fifty_day_avg": 0.7503,
-      "two_hundred_day_avg": 0.79445,
+      "fifty_day_avg": 0.7497,
+      "two_hundred_day_avg": 0.7941,
       "shares_outstanding": 1368908143,
       "price_series": [
         {
@@ -11851,7 +11851,7 @@
       "quote_time": 1798085094,
       "beta": null,
       "distribution_yield_ttm": null,
-      "yahoo_dividend_yield": 0.0508,
+      "yahoo_dividend_yield": 0.0505,
       "dpu_ttm_cents": null,
       "dpu_last_period_cents": null,
       "dpu_currency": "SGD",
@@ -11989,7 +11989,7 @@
         "composite": 89
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.622Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.749Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -12006,8 +12006,8 @@
       "market_cap": 551277056,
       "fifty_two_week_high": 0.525,
       "fifty_two_week_low": 0.445,
-      "fifty_day_avg": 0.4777,
-      "two_hundred_day_avg": 0.482775,
+      "fifty_day_avg": 0.4781,
+      "two_hundred_day_avg": 0.48295,
       "shares_outstanding": 1125055242,
       "price_series": [
         {
@@ -12394,7 +12394,7 @@
         "composite": 71
       },
       "passes_user_screen": true,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.660Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.782Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -12799,7 +12799,7 @@
         "composite": 43
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.694Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.832Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -12816,8 +12816,8 @@
       "market_cap": 327583424,
       "fifty_two_week_high": 0.28,
       "fifty_two_week_low": 0.147,
-      "fifty_day_avg": 0.16428,
-      "two_hundred_day_avg": 0.211685,
+      "fifty_day_avg": 0.16364,
+      "two_hundred_day_avg": 0.21118,
       "shares_outstanding": 2127165092,
       "price_series": [
         {
@@ -13064,7 +13064,7 @@
       "quote_time": 1798085094,
       "beta": 0.367,
       "distribution_yield_ttm": 0.13116883116883116,
-      "yahoo_dividend_yield": 0.122700006,
+      "yahoo_dividend_yield": 0.1195,
       "dpu_ttm_cents": 2.02,
       "dpu_last_period_cents": 0.48,
       "dpu_currency": "SGD",
@@ -13072,7 +13072,7 @@
       "ex_dividend_date": 1793836800,
       "five_year_avg_div_yield": 0.0942,
       "forward_dpu_guidance": "No explicit DPU guidance. Divestment of 8 Indonesian hospitals + 3 non-core assets (~S$471.5m, 2.1% premium) fully completed 20 Oct 2026; proceeds to repay CGIF bonds (all redeemed 19 Oct 2026), SBLC and syndicated loans. Put option over remaining 6 Indonesian hospitals (~S$294.8m) extended to 31 Mar 2027. Presentation flags proposal of a special distribution (not quantified). From 1 Oct 2026 hospital rents move to GOR-based terms. Sustained IDR/JPY weakness cut 1H 2026 DPU 13.3%",
-      "yield_gap_yahoo_vs_manager": -0.008468825168831157,
+      "yield_gap_yahoo_vs_manager": -0.011668831168831162,
       "forward_yield_run_rate": 0.12467532467532466,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -13203,7 +13203,7 @@
         "composite": 68
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.731Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.856Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -13220,8 +13220,8 @@
       "market_cap": 205243024,
       "fifty_two_week_high": 0.49,
       "fifty_two_week_low": 0.35,
-      "fifty_day_avg": 0.4476,
-      "two_hundred_day_avg": 0.450125,
+      "fifty_day_avg": 0.4463,
+      "two_hundred_day_avg": 0.449875,
       "shares_outstanding": 519602601,
       "price_series": [
         {
@@ -13605,7 +13605,7 @@
         "composite": 58
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.854Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.907Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     },
     {
@@ -13625,8 +13625,8 @@
       "market_cap": 213829168,
       "fifty_two_week_high": 0.31,
       "fifty_two_week_low": 0.157,
-      "fifty_day_avg": 0.16216,
-      "two_hundred_day_avg": 0.19708,
+      "fifty_day_avg": 0.16194,
+      "two_hundred_day_avg": 0.1966,
       "shares_outstanding": 1344837568,
       "price_series": [
         {
@@ -13872,8 +13872,8 @@
       ],
       "quote_time": 1798083797,
       "beta": 0.628,
-      "distribution_yield_ttm": 0.0655754716981132,
-      "yahoo_dividend_yield": 0.070300005,
+      "distribution_yield_ttm": 0.06552358490566038,
+      "yahoo_dividend_yield": 0.0699,
       "dpu_ttm_cents": 0.75,
       "dpu_last_period_cents": 0.37,
       "dpu_currency": "EUR",
@@ -13881,8 +13881,8 @@
       "ex_dividend_date": 1786579200,
       "five_year_avg_div_yield": 0.073,
       "forward_dpu_guidance": "No quantitative DPU guidance. Finance costs expected to increase due to refinancing exercises and additional borrowings for Berlin Campus repositioning; manager evaluating strategic and funding options to manage impact on capital structure and distributions. Spanish Portfolio refinancing (extension to Dec 2029) expected to be finalised 2H 2026. Berlin Campus Phase 1 completion expected 3Q 2027; BVG 25-year lease signed Sep 2026.",
-      "yield_gap_yahoo_vs_manager": 0.004724533301886796,
-      "forward_yield_run_rate": 0.0647011320754717,
+      "yield_gap_yahoo_vs_manager": 0.004376415094339628,
+      "forward_yield_run_rate": 0.06464993710691824,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
       "distribution_frequency": 2,
@@ -14018,7 +14018,7 @@
         "composite": 72
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.863Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.938Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -14038,8 +14038,8 @@
       "market_cap": 180501952,
       "fifty_two_week_high": 0.37,
       "fifty_two_week_low": 0.255,
-      "fifty_day_avg": 0.294,
-      "two_hundred_day_avg": 0.3174,
+      "fifty_day_avg": 0.2931,
+      "two_hundred_day_avg": 0.31705,
       "shares_outstanding": 668525676,
       "price_series": [
         {
@@ -14292,7 +14292,7 @@
       "dpu_currency": "GBP",
       "payout_ratio": 0.32689998,
       "ex_dividend_date": 1782172800,
-      "five_year_avg_div_yield": 0.0946,
+      "five_year_avg_div_yield": 0.0947,
       "forward_dpu_guidance": "FY2026 DPU expected to rise steadily, underpinned by recent acquisitions and progressive execution of asset repositioning (barring material adverse developments). Net gearing likely to trend towards 35-40% target. Remaining DWP regears for 2028 expiries in progress; Lindsay House PBSA conversion to open Sep 2027.",
       "yield_gap_yahoo_vs_manager": -0.004277773777777771,
       "forward_yield_run_rate": 0.11518518518518517,
@@ -14438,7 +14438,7 @@
         "composite": 89
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.868Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:01.989Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -14455,8 +14455,8 @@
       "market_cap": 60403228,
       "fifty_two_week_high": 0.075,
       "fifty_two_week_low": 0.03,
-      "fifty_day_avg": 0.03298,
-      "two_hundred_day_avg": 0.04621,
+      "fifty_day_avg": 0.03302,
+      "two_hundred_day_avg": 0.046075,
       "shares_outstanding": 1776565421,
       "price_series": [
         {
@@ -14854,7 +14854,7 @@
         "composite": 32
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:22.943Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:02.019Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -14871,8 +14871,8 @@
       "market_cap": 130808688,
       "fifty_two_week_high": 0.23,
       "fifty_two_week_low": 0.089,
-      "fifty_day_avg": 0.10324,
-      "two_hundred_day_avg": 0.14392,
+      "fifty_day_avg": 0.10288,
+      "two_hundred_day_avg": 0.14351,
       "shares_outstanding": 1437458171,
       "price_series": [
         {
@@ -15273,7 +15273,7 @@
         "composite": 58
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:23.021Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:02.065Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -15290,8 +15290,8 @@
       "market_cap": 262412832,
       "fifty_two_week_high": 0.57,
       "fifty_two_week_low": 0.415,
-      "fifty_day_avg": 0.4322,
-      "two_hundred_day_avg": 0.4891,
+      "fifty_day_avg": 0.4323,
+      "two_hundred_day_avg": 0.488675,
       "shares_outstanding": 610262404,
       "price_series": [
         {
@@ -15538,7 +15538,7 @@
       "quote_time": 1798076616,
       "beta": 0.583,
       "distribution_yield_ttm": 0.10372093023255814,
-      "yahoo_dividend_yield": 0.104899995,
+      "yahoo_dividend_yield": 0.1037,
       "dpu_ttm_cents": 4.46,
       "dpu_last_period_cents": 2.16,
       "dpu_currency": "USD",
@@ -15546,7 +15546,7 @@
       "ex_dividend_date": 1787270400,
       "five_year_avg_div_yield": 0.0874,
       "forward_dpu_guidance": "No quantitative DPU guidance. Manager focused on leasing, disciplined capital recycling (BJ's Quincy sold Sep 2026 at 4.9% above valuation) and prudent growth; no refinancing requirement until February 2028; weighted average interest rate declining.",
-      "yield_gap_yahoo_vs_manager": 0.0011790647674418536,
+      "yield_gap_yahoo_vs_manager": -0.000020930232558141748,
       "forward_yield_run_rate": 0.10046511627906977,
       "forward_yield_guidance": null,
       "dpu_ttm_is_stub": false,
@@ -15681,7 +15681,7 @@
         "composite": 72
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:23.033Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:02.098Z",
       "facts_fetched_at": "2026-10-26T05:06:05Z"
     },
     {
@@ -15698,8 +15698,8 @@
       "market_cap": 98037304,
       "fifty_two_week_high": 0.265,
       "fifty_two_week_low": 0.154,
-      "fifty_day_avg": 0.1988,
-      "two_hundred_day_avg": 0.21584,
+      "fifty_day_avg": 0.19788,
+      "two_hundred_day_avg": 0.21546,
       "shares_outstanding": 580102394,
       "price_series": [
         {
@@ -15946,7 +15946,7 @@
       "quote_time": 1798084766,
       "beta": 0.845,
       "distribution_yield_ttm": 0.024733727810650884,
-      "yahoo_dividend_yield": 0.0224,
+      "yahoo_dividend_yield": 0.024500001,
       "dpu_ttm_cents": 0.418,
       "dpu_last_period_cents": 0,
       "dpu_currency": "USD",
@@ -15954,7 +15954,7 @@
       "ex_dividend_date": 1772668800,
       "five_year_avg_div_yield": 0.0254,
       "forward_dpu_guidance": "Distributions SUSPENDED effective 1H 2026, expected to remain until 2H 2028 (may resume earlier). Rationale: ~US$100m capex FY2025-27 (US$26.6m FY2026, US$45.0m FY2027) vs US$26.0m cash; gearing ~43% near 50% limit; US$198.5m secured term loan due Sep 2026 under extension/amendment negotiations. Equity fund raising kept as contingency. Strategic review ongoing: managers \"remain in discussions with the Sponsor on a potential transaction relating to the Stapled Securities\" (23 Oct 2026)",
-      "yield_gap_yahoo_vs_manager": -0.002333727810650884,
+      "yield_gap_yahoo_vs_manager": -0.0002337268106508833,
       "forward_yield_run_rate": 0,
       "forward_yield_guidance": 0,
       "dpu_ttm_is_stub": false,
@@ -16080,7 +16080,7 @@
         "composite": 47
       },
       "passes_user_screen": false,
-      "yahoo_fetched_at": "2026-12-24T17:29:23.037Z",
+      "yahoo_fetched_at": "2026-12-25T17:27:02.238Z",
       "facts_fetched_at": "2026-10-26T05:00:00Z"
     }
   ]
