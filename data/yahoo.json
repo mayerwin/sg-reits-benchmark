@@ -1,21 +1,21 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T18:19:14.996Z",
+    "generated_at": "2027-01-01T18:39:19.960Z",
     "source": "Yahoo Finance v8 chart + v10 quoteSummary",
     "master_validated": "2026-10-26",
     "auth_mode": "full",
     "fx": {
       "SGD": 1,
-      "USD": 1.3038,
-      "EUR": 1.3748,
-      "GBP": 1.6516
+      "USD": 1.3041,
+      "EUR": 1.3745,
+      "GBP": 1.6517
     }
   },
   "data": [
     {
       "ticker": "C38U",
       "name": "CapitaLand Integrated Commercial Trust",
-      "fetched_at": "2026-12-31T18:19:14.996Z",
+      "fetched_at": "2027-01-01T18:39:19.960Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/C38U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/C38U.SI/"
@@ -274,7 +274,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.026500002,
+        "dividendYield_trailing": 0.026600001,
         "dividendRate_trailing": 0.06,
         "trailingAnnualDividendYield": 0.052863434,
         "trailingAnnualDividendRate": 0.12,
@@ -290,8 +290,8 @@
         "beta": 0.5,
         "fiftyTwoWeekHigh": 2.57,
         "fiftyTwoWeekLow": 2.16,
-        "fiftyDayAverage": 2.277,
-        "twoHundredDayAverage": 2.3309,
+        "fiftyDayAverage": 2.2782,
+        "twoHundredDayAverage": 2.3302,
         "sharesOutstanding": 7886488409,
         "floatShares": 5688566534,
         "currency": "SGD",
@@ -303,7 +303,7 @@
     {
       "ticker": "A17U",
       "name": "CapitaLand Ascendas REIT",
-      "fetched_at": "2026-12-31T18:19:14.997Z",
+      "fetched_at": "2027-01-01T18:39:19.960Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/A17U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/A17U.SI/"
@@ -562,7 +562,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0701,
+        "dividendYield_trailing": 0.0705,
         "dividendRate_trailing": 0.15,
         "trailingAnnualDividendYield": 0.07009346,
         "trailingAnnualDividendRate": 0.15,
@@ -578,8 +578,8 @@
         "beta": 0.539,
         "fiftyTwoWeekHigh": 2.92,
         "fiftyTwoWeekLow": 2.03,
-        "fiftyDayAverage": 2.1552,
-        "twoHundredDayAverage": 2.3796,
+        "fiftyDayAverage": 2.1544,
+        "twoHundredDayAverage": 2.3773,
         "sharesOutstanding": 5000149821,
         "floatShares": 4993815877,
         "currency": "SGD",
@@ -591,7 +591,7 @@
     {
       "ticker": "HMN",
       "name": "CapitaLand Ascott Trust",
-      "fetched_at": "2026-12-31T18:19:14.997Z",
+      "fetched_at": "2027-01-01T18:39:19.960Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/HMN.SI",
         "quote_summary": "https://finance.yahoo.com/quote/HMN.SI/"
@@ -850,7 +850,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0736,
+        "dividendYield_trailing": 0.074499995,
         "dividendRate_trailing": 0.06,
         "trailingAnnualDividendYield": 0.07349398,
         "trailingAnnualDividendRate": 0.061,
@@ -866,8 +866,8 @@
         "beta": 0.525,
         "fiftyTwoWeekHigh": 0.99,
         "fiftyTwoWeekLow": 0.785,
-        "fiftyDayAverage": 0.821,
-        "twoHundredDayAverage": 0.8643,
+        "fiftyDayAverage": 0.8215,
+        "twoHundredDayAverage": 0.8638,
         "sharesOutstanding": 3851435000,
         "floatShares": 2834733189,
         "currency": "SGD",
@@ -879,7 +879,7 @@
     {
       "ticker": "AU8U",
       "name": "CapitaLand China Trust",
-      "fetched_at": "2026-12-31T18:19:14.998Z",
+      "fetched_at": "2027-01-01T18:39:19.961Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/AU8U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/AU8U.SI/"
@@ -1138,7 +1138,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0845,
+        "dividendYield_trailing": 0.0867,
         "dividendRate_trailing": 0.05,
         "trailingAnnualDividendYield": 0.08275862,
         "trailingAnnualDividendRate": 0.048,
@@ -1154,8 +1154,8 @@
         "beta": 0.693,
         "fiftyTwoWeekHigh": 0.81,
         "fiftyTwoWeekLow": 0.505,
-        "fiftyDayAverage": 0.5843,
-        "twoHundredDayAverage": 0.632075,
+        "fiftyDayAverage": 0.5837,
+        "twoHundredDayAverage": 0.631575,
         "sharesOutstanding": 1757150191,
         "floatShares": 1299113851,
         "currency": "SGD",
@@ -1168,7 +1168,7 @@
     {
       "ticker": "CY6U",
       "name": "CapitaLand India Trust",
-      "fetched_at": "2026-12-31T18:19:15.242Z",
+      "fetched_at": "2027-01-01T18:39:20.118Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/CY6U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/CY6U.SI/"
@@ -1427,7 +1427,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0545,
+        "dividendYield_trailing": 0.0557,
         "dividendRate_trailing": 0.05,
         "trailingAnnualDividendYield": 0.08404256,
         "trailingAnnualDividendRate": 0.079,
@@ -1443,8 +1443,8 @@
         "beta": 0.658,
         "fiftyTwoWeekHigh": 1.32,
         "fiftyTwoWeekLow": 0.83,
-        "fiftyDayAverage": 0.8874,
-        "twoHundredDayAverage": 0.9753,
+        "fiftyDayAverage": 0.8886,
+        "twoHundredDayAverage": 0.9745,
         "sharesOutstanding": 1491240968,
         "floatShares": 1130145744,
         "currency": "SGD",
@@ -1456,7 +1456,7 @@
     {
       "ticker": "M44U",
       "name": "Mapletree Logistics Trust",
-      "fetched_at": "2026-12-31T18:19:15.247Z",
+      "fetched_at": "2027-01-01T18:39:20.186Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/M44U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/M44U.SI/"
@@ -1715,7 +1715,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0712,
+        "dividendYield_trailing": 0.072,
         "dividendRate_trailing": 0.07,
         "trailingAnnualDividendYield": 0.07156863,
         "trailingAnnualDividendRate": 0.073,
@@ -1731,8 +1731,8 @@
         "beta": 0.621,
         "fiftyTwoWeekHigh": 1.37,
         "fiftyTwoWeekLow": 0.965,
-        "fiftyDayAverage": 1.0471,
-        "twoHundredDayAverage": 1.146975,
+        "fiftyDayAverage": 1.0461,
+        "twoHundredDayAverage": 1.145925,
         "sharesOutstanding": 5148894098,
         "floatShares": 3442549972,
         "currency": "SGD",
@@ -1744,7 +1744,7 @@
     {
       "ticker": "ME8U",
       "name": "Mapletree Industrial Trust",
-      "fetched_at": "2026-12-31T18:19:15.263Z",
+      "fetched_at": "2027-01-01T18:39:20.194Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/ME8U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/ME8U.SI/"
@@ -2003,11 +2003,11 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0748,
+        "dividendYield_trailing": 0.0762,
         "dividendRate_trailing": 0.12,
         "trailingAnnualDividendYield": 0.07454546,
         "trailingAnnualDividendRate": 0.123,
-        "fiveYearAvgDividendYield": 0.055,
+        "fiveYearAvgDividendYield": 0.055099999999999996,
         "exDividendDate": 1793664000,
         "payoutRatio": 0.021300001,
         "marketCap": 4627849728,
@@ -2019,8 +2019,8 @@
         "beta": 0.366,
         "fiftyTwoWeekHigh": 2.13,
         "fiftyTwoWeekLow": 1.56,
-        "fiftyDayAverage": 1.6766,
-        "twoHundredDayAverage": 1.86975,
+        "fiftyDayAverage": 1.6742,
+        "twoHundredDayAverage": 1.8678,
         "sharesOutstanding": 2856697444,
         "floatShares": 2135580976,
         "currency": "SGD",
@@ -2032,7 +2032,7 @@
     {
       "ticker": "N2IU",
       "name": "Mapletree Pan Asia Commercial Trust",
-      "fetched_at": "2026-12-31T18:19:15.377Z",
+      "fetched_at": "2027-01-01T18:39:20.227Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/N2IU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/N2IU.SI/"
@@ -2291,7 +2291,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0695,
+        "dividendYield_trailing": 0.0701,
         "dividendRate_trailing": 0.08,
         "trailingAnnualDividendYield": 0.06991151,
         "trailingAnnualDividendRate": 0.079,
@@ -2307,8 +2307,8 @@
         "beta": 0.55,
         "fiftyTwoWeekHigh": 1.49,
         "fiftyTwoWeekLow": 1.07,
-        "fiftyDayAverage": 1.128,
-        "twoHundredDayAverage": 1.24415,
+        "fiftyDayAverage": 1.1278,
+        "twoHundredDayAverage": 1.24285,
         "sharesOutstanding": 5291444691,
         "floatShares": 2197670040,
         "currency": "SGD",
@@ -2320,7 +2320,7 @@
     {
       "ticker": "K71U",
       "name": "Keppel REIT",
-      "fetched_at": "2026-12-31T18:19:15.419Z",
+      "fetched_at": "2027-01-01T18:39:20.287Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/K71U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/K71U.SI/"
@@ -2579,7 +2579,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.042,
+        "dividendYield_trailing": 0.0428,
         "dividendRate_trailing": 0.03,
         "trailingAnnualDividendYield": 0.061445784,
         "trailingAnnualDividendRate": 0.051,
@@ -2595,8 +2595,8 @@
         "beta": 0.389,
         "fiftyTwoWeekHigh": 1.01,
         "fiftyTwoWeekLow": 0.78,
-        "fiftyDayAverage": 0.812,
-        "twoHundredDayAverage": 0.8607,
+        "fiftyDayAverage": 0.8126,
+        "twoHundredDayAverage": 0.860075,
         "sharesOutstanding": 4993182215,
         "floatShares": 3583789367,
         "currency": "SGD",
@@ -2608,7 +2608,7 @@
     {
       "ticker": "AJBU",
       "name": "Keppel DC REIT",
-      "fetched_at": "2026-12-31T18:19:15.442Z",
+      "fetched_at": "2027-01-01T18:39:20.329Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/AJBU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/AJBU.SI/"
@@ -2867,7 +2867,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0387,
+        "dividendYield_trailing": 0.039100002,
         "dividendRate_trailing": 0.08,
         "trailingAnnualDividendYield": 0.053398058,
         "trailingAnnualDividendRate": 0.11,
@@ -2883,8 +2883,8 @@
         "beta": 0.861,
         "fiftyTwoWeekHigh": 2.42,
         "fiftyTwoWeekLow": 1.95,
-        "fiftyDayAverage": 2.0796,
-        "twoHundredDayAverage": 2.19955,
+        "fiftyDayAverage": 2.0798,
+        "twoHundredDayAverage": 2.19825,
         "sharesOutstanding": 2752201363,
         "floatShares": 2054810504,
         "currency": "SGD",
@@ -2896,7 +2896,7 @@
     {
       "ticker": "CMOU",
       "name": "KORE US REIT",
-      "fetched_at": "2026-12-31T18:19:15.506Z",
+      "fetched_at": "2027-01-01T18:39:20.350Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/CMOU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/CMOU.SI/"
@@ -3171,8 +3171,8 @@
         "beta": 1.707,
         "fiftyTwoWeekHigh": 0.26,
         "fiftyTwoWeekLow": 0.125,
-        "fiftyDayAverage": 0.13814,
-        "twoHundredDayAverage": 0.16848,
+        "fiftyDayAverage": 0.13792,
+        "twoHundredDayAverage": 0.16819,
         "sharesOutstanding": 1044450254,
         "floatShares": 844709587,
         "currency": "USD",
@@ -3184,7 +3184,7 @@
     {
       "ticker": "J69U",
       "name": "Frasers Centrepoint Trust",
-      "fetched_at": "2026-12-31T18:19:15.556Z",
+      "fetched_at": "2027-01-01T18:39:20.375Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/J69U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/J69U.SI/"
@@ -3443,7 +3443,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0589,
+        "dividendYield_trailing": 0.059499998,
         "dividendRate_trailing": 0.12,
         "trailingAnnualDividendYield": 0.058767773,
         "trailingAnnualDividendRate": 0.124,
@@ -3459,8 +3459,8 @@
         "beta": 0.318,
         "fiftyTwoWeekHigh": 2.37,
         "fiftyTwoWeekLow": 2.03,
-        "fiftyDayAverage": 2.1086,
-        "twoHundredDayAverage": 2.18495,
+        "fiftyDayAverage": 2.1096,
+        "twoHundredDayAverage": 2.1841,
         "sharesOutstanding": 2046238859,
         "floatShares": 1393959298,
         "currency": "SGD",
@@ -3472,7 +3472,7 @@
     {
       "ticker": "BUOU",
       "name": "Frasers Logistics & Commercial Trust",
-      "fetched_at": "2026-12-31T18:19:15.616Z",
+      "fetched_at": "2027-01-01T18:39:20.422Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/BUOU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/BUOU.SI/"
@@ -3731,11 +3731,11 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0747,
+        "dividendYield_trailing": 0.0766,
         "dividendRate_trailing": 0.06,
         "trailingAnnualDividendYield": 0.07468354,
         "trailingAnnualDividendRate": 0.059,
-        "fiveYearAvgDividendYield": 0.057800000000000004,
+        "fiveYearAvgDividendYield": 0.0579,
         "exDividendDate": 1794960000,
         "payoutRatio": 1.0605999,
         "marketCap": 2943449856,
@@ -3747,8 +3747,8 @@
         "beta": 0.683,
         "fiftyTwoWeekHigh": 1.05,
         "fiftyTwoWeekLow": 0.745,
-        "fiftyDayAverage": 0.8354,
-        "twoHundredDayAverage": 0.917625,
+        "fiftyDayAverage": 0.8332,
+        "twoHundredDayAverage": 0.9167,
         "sharesOutstanding": 3822662070,
         "floatShares": 3703165654,
         "currency": "SGD",
@@ -3760,12 +3760,12 @@
       "summary_carried_fields": [
         "payoutRatio"
       ],
-      "summary_carried_since": "2026-12-30T18:11:23.994Z"
+      "summary_carried_since": "2026-12-31T18:19:15.616Z"
     },
     {
       "ticker": "T82U",
       "name": "Suntec REIT",
-      "fetched_at": "2026-12-31T18:19:15.623Z",
+      "fetched_at": "2027-01-01T18:39:20.492Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/T82U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/T82U.SI/"
@@ -4024,7 +4024,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0635,
+        "dividendYield_trailing": 0.0651,
         "dividendRate_trailing": 0.08,
         "trailingAnnualDividendYield": 0.061417326,
         "trailingAnnualDividendRate": 0.078,
@@ -4040,8 +4040,8 @@
         "beta": 0.281,
         "fiftyTwoWeekHigh": 1.58,
         "fiftyTwoWeekLow": 1.2,
-        "fiftyDayAverage": 1.3054,
-        "twoHundredDayAverage": 1.41765,
+        "fiftyDayAverage": 1.3032,
+        "twoHundredDayAverage": 1.41685,
         "sharesOutstanding": 2958585829,
         "floatShares": 1817163416,
         "currency": "SGD",
@@ -4053,7 +4053,7 @@
     {
       "ticker": "C2PU",
       "name": "Parkway Life REIT",
-      "fetched_at": "2026-12-31T18:19:15.687Z",
+      "fetched_at": "2027-01-01T18:39:20.493Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/C2PU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/C2PU.SI/"
@@ -4312,7 +4312,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0402,
+        "dividendYield_trailing": 0.040599998,
         "dividendRate_trailing": 0.16,
         "trailingAnnualDividendYield": 0.04019608,
         "trailingAnnualDividendRate": 0.164,
@@ -4328,8 +4328,8 @@
         "beta": 0.37,
         "fiftyTwoWeekHigh": 4.31,
         "fiftyTwoWeekLow": 3.84,
-        "fiftyDayAverage": 3.9906,
-        "twoHundredDayAverage": 4.0349,
+        "fiftyDayAverage": 3.9908,
+        "twoHundredDayAverage": 4.03485,
         "sharesOutstanding": 652753501,
         "floatShares": 438240159,
         "currency": "SGD",
@@ -4341,7 +4341,7 @@
     {
       "ticker": "SEB",
       "name": "Stoneweg Europe Stapled Trust",
-      "fetched_at": "2026-12-31T18:19:15.725Z",
+      "fetched_at": "2027-01-01T18:39:20.517Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/SEB.SI",
         "quote_summary": "https://finance.yahoo.com/quote/SEB.SI/"
@@ -4616,8 +4616,8 @@
         "beta": 0.53,
         "fiftyTwoWeekHigh": 2.6,
         "fiftyTwoWeekLow": 1.98,
-        "fiftyDayAverage": 2.0456,
-        "twoHundredDayAverage": 2.21725,
+        "fiftyDayAverage": 2.0452,
+        "twoHundredDayAverage": 2.2158,
         "sharesOutstanding": 0,
         "floatShares": 357819749,
         "currency": "SGD",
@@ -4629,7 +4629,7 @@
     {
       "ticker": "TS0U",
       "name": "OUE REIT",
-      "fetched_at": "2026-12-31T18:19:15.788Z",
+      "fetched_at": "2027-01-01T18:39:20.581Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/TS0U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/TS0U.SI/"
@@ -4888,7 +4888,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0717,
+        "dividendYield_trailing": 0.0738,
         "dividendRate_trailing": 0.03,
         "trailingAnnualDividendYield": 0.071428575,
         "trailingAnnualDividendRate": 0.025,
@@ -4905,7 +4905,7 @@
         "fiftyTwoWeekHigh": 0.39,
         "fiftyTwoWeekLow": 0.33,
         "fiftyDayAverage": 0.3404,
-        "twoHundredDayAverage": 0.35175,
+        "twoHundredDayAverage": 0.351625,
         "sharesOutstanding": 5548537563,
         "floatShares": 557147133,
         "currency": "SGD",
@@ -4918,7 +4918,7 @@
     {
       "ticker": "P40U",
       "name": "Starhill Global REIT",
-      "fetched_at": "2026-12-31T18:19:15.809Z",
+      "fetched_at": "2027-01-01T18:39:20.628Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/P40U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/P40U.SI/"
@@ -5177,11 +5177,11 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.08,
+        "dividendYield_trailing": 0.0809,
         "dividendRate_trailing": 0.04,
         "trailingAnnualDividendYield": 0.07872341,
         "trailingAnnualDividendRate": 0.037,
-        "fiveYearAvgDividendYield": 0.0705,
+        "fiveYearAvgDividendYield": 0.0706,
         "exDividendDate": 1785888000,
         "payoutRatio": 1.8718,
         "marketCap": 1082192256,
@@ -5193,8 +5193,8 @@
         "beta": 0.483,
         "fiftyTwoWeekHigh": 0.6,
         "fiftyTwoWeekLow": 0.45,
-        "fiftyDayAverage": 0.4783,
-        "twoHundredDayAverage": 0.522375,
+        "fiftyDayAverage": 0.4777,
+        "twoHundredDayAverage": 0.52195,
         "sharesOutstanding": 2327295313,
         "floatShares": 1504714801,
         "currency": "SGD",
@@ -5206,7 +5206,7 @@
     {
       "ticker": "JYEU",
       "name": "Lendlease Global Commercial REIT",
-      "fetched_at": "2026-12-31T18:19:15.869Z",
+      "fetched_at": "2027-01-01T18:39:20.694Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/JYEU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/JYEU.SI/"
@@ -5481,8 +5481,8 @@
         "beta": 0.618,
         "fiftyTwoWeekHigh": 0.66,
         "fiftyTwoWeekLow": 0.515,
-        "fiftyDayAverage": 0.553,
-        "twoHundredDayAverage": 0.560175,
+        "fiftyDayAverage": 0.5544,
+        "twoHundredDayAverage": 0.5603,
         "sharesOutstanding": 3378307685,
         "floatShares": 2326724669,
         "currency": "SGD",
@@ -5494,7 +5494,7 @@
     {
       "ticker": "9A4U",
       "name": "ESR REIT",
-      "fetched_at": "2026-12-31T18:19:15.908Z",
+      "fetched_at": "2027-01-01T18:39:20.695Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/9A4U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/9A4U.SI/"
@@ -5753,11 +5753,11 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.107700005,
+        "dividendYield_trailing": 0.109799996,
         "dividendRate_trailing": 0.22,
         "trailingAnnualDividendYield": 0.10776699,
         "trailingAnnualDividendRate": 0.222,
-        "fiveYearAvgDividendYield": 0.0705,
+        "fiveYearAvgDividendYield": 0.0706,
         "exDividendDate": 1785801600,
         "payoutRatio": null,
         "marketCap": 1632276608,
@@ -5769,8 +5769,8 @@
         "beta": 0.613,
         "fiftyTwoWeekHigh": 2.82,
         "fiftyTwoWeekLow": 1.85,
-        "fiftyDayAverage": 1.9894,
-        "twoHundredDayAverage": 2.24175,
+        "fiftyDayAverage": 1.9906,
+        "twoHundredDayAverage": 2.2399,
         "sharesOutstanding": 808057707,
         "floatShares": 611699684,
         "currency": "SGD",
@@ -5783,7 +5783,7 @@
     {
       "ticker": "O5RU",
       "name": "AIMS APAC REIT",
-      "fetched_at": "2026-12-31T18:19:15.959Z",
+      "fetched_at": "2027-01-01T18:39:20.759Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/O5RU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/O5RU.SI/"
@@ -6042,7 +6042,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0744,
+        "dividendYield_trailing": 0.075500004,
         "dividendRate_trailing": 0.1,
         "trailingAnnualDividendYield": 0.074074075,
         "trailingAnnualDividendRate": 0.1,
@@ -6058,8 +6058,8 @@
         "beta": 0.381,
         "fiftyTwoWeekHigh": 1.67,
         "fiftyTwoWeekLow": 1.27,
-        "fiftyDayAverage": 1.3404,
-        "twoHundredDayAverage": 1.47445,
+        "fiftyDayAverage": 1.3398,
+        "twoHundredDayAverage": 1.4739,
         "sharesOutstanding": 827835602,
         "floatShares": 630901670,
         "currency": "SGD",
@@ -6071,7 +6071,7 @@
     {
       "ticker": "J85",
       "name": "CDL Hospitality Trusts",
-      "fetched_at": "2026-12-31T18:19:16.027Z",
+      "fetched_at": "2027-01-01T18:39:20.801Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/J85.SI",
         "quote_summary": "https://finance.yahoo.com/quote/J85.SI/"
@@ -6330,7 +6330,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.077199996,
+        "dividendYield_trailing": 0.0784,
         "dividendRate_trailing": 0.05,
         "trailingAnnualDividendYield": 0.078125,
         "trailingAnnualDividendRate": 0.05,
@@ -6346,8 +6346,8 @@
         "beta": 0.469,
         "fiftyTwoWeekHigh": 0.885,
         "fiftyTwoWeekLow": 0.605,
-        "fiftyDayAverage": 0.66138846,
-        "twoHundredDayAverage": 0.7449221,
+        "fiftyDayAverage": 0.65988845,
+        "twoHundredDayAverage": 0.7440471,
         "sharesOutstanding": 1517045317,
         "floatShares": 1030494668,
         "currency": "SGD",
@@ -6360,7 +6360,7 @@
     {
       "ticker": "Q5T",
       "name": "Far East Hospitality Trust",
-      "fetched_at": "2026-12-31T18:19:16.112Z",
+      "fetched_at": "2027-01-01T18:39:20.825Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/Q5T.SI",
         "quote_summary": "https://finance.yahoo.com/quote/Q5T.SI/"
@@ -6619,7 +6619,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0672,
+        "dividendYield_trailing": 0.0679,
         "dividendRate_trailing": 0.03,
         "trailingAnnualDividendYield": 0.0742268,
         "trailingAnnualDividendRate": 0.036,
@@ -6635,8 +6635,8 @@
         "beta": 0.477,
         "fiftyTwoWeekHigh": 0.625,
         "fiftyTwoWeekLow": 0.45,
-        "fiftyDayAverage": 0.4917,
-        "twoHundredDayAverage": 0.54415,
+        "fiftyDayAverage": 0.4912,
+        "twoHundredDayAverage": 0.543625,
         "sharesOutstanding": 2058144000,
         "floatShares": 1117386959,
         "currency": "SGD",
@@ -6648,7 +6648,7 @@
     {
       "ticker": "CRPU",
       "name": "Sasseur REIT",
-      "fetched_at": "2026-12-31T18:19:16.129Z",
+      "fetched_at": "2027-01-01T18:39:20.853Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/CRPU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/CRPU.SI/"
@@ -6907,11 +6907,11 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.1086,
+        "dividendYield_trailing": 0.1095,
         "dividendRate_trailing": 0.07,
         "trailingAnnualDividendYield": 0.10322581,
         "trailingAnnualDividendRate": 0.064,
-        "fiveYearAvgDividendYield": 0.08960000000000001,
+        "fiveYearAvgDividendYield": 0.0897,
         "exDividendDate": 1788998400,
         "payoutRatio": 1.4331,
         "marketCap": 780379328,
@@ -6923,8 +6923,8 @@
         "beta": 0.537,
         "fiftyTwoWeekHigh": 0.72,
         "fiftyTwoWeekLow": 0.585,
-        "fiftyDayAverage": 0.6051,
-        "twoHundredDayAverage": 0.6489,
+        "fiftyDayAverage": 0.6055,
+        "twoHundredDayAverage": 0.648725,
         "sharesOutstanding": 1268909435,
         "floatShares": 578990686,
         "currency": "SGD",
@@ -6936,7 +6936,7 @@
     {
       "ticker": "8C8U",
       "name": "Centurion Accommodation REIT",
-      "fetched_at": "2026-12-31T18:19:16.144Z",
+      "fetched_at": "2027-01-01T18:39:20.903Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/8C8U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/8C8U.SI/"
@@ -7195,7 +7195,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0343,
+        "dividendYield_trailing": 0.0346,
         "dividendRate_trailing": 0.03,
         "trailingAnnualDividendYield": 0.057843138,
         "trailingAnnualDividendRate": 0.059,
@@ -7212,7 +7212,7 @@
         "fiftyTwoWeekHigh": 1.2,
         "fiftyTwoWeekLow": 0.99,
         "fiftyDayAverage": 1.0329,
-        "twoHundredDayAverage": 1.082875,
+        "twoHundredDayAverage": 1.082375,
         "sharesOutstanding": 1731134844,
         "floatShares": 917125783,
         "currency": "SGD",
@@ -7224,7 +7224,7 @@
     {
       "ticker": "NTDU",
       "name": "NTT DC REIT",
-      "fetched_at": "2026-12-31T18:19:16.233Z",
+      "fetched_at": "2027-01-01T18:39:20.968Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/NTDU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/NTDU.SI/"
@@ -7483,7 +7483,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.1086,
+        "dividendYield_trailing": 0.1092,
         "dividendRate_trailing": 0.1,
         "trailingAnnualDividendYield": 0.09010989,
         "trailingAnnualDividendRate": 0.082,
@@ -7499,8 +7499,8 @@
         "beta": null,
         "fiftyTwoWeekHigh": 1.06,
         "fiftyTwoWeekLow": 0.845,
-        "fiftyDayAverage": 0.9004,
-        "twoHundredDayAverage": 0.93365,
+        "fiftyDayAverage": 0.9009,
+        "twoHundredDayAverage": 0.9335,
         "sharesOutstanding": 1041425228,
         "floatShares": 682810451,
         "currency": "USD",
@@ -7512,12 +7512,12 @@
       "summary_carried_fields": [
         "payoutRatio"
       ],
-      "summary_carried_since": "2026-12-30T18:11:24.452Z"
+      "summary_carried_since": "2026-12-31T18:19:16.233Z"
     },
     {
       "ticker": "DCRU",
       "name": "Digital Core REIT",
-      "fetched_at": "2026-12-31T18:19:16.290Z",
+      "fetched_at": "2027-01-01T18:39:20.969Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/DCRU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/DCRU.SI/"
@@ -7776,7 +7776,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.08180001,
+        "dividendYield_trailing": 0.0828,
         "dividendRate_trailing": 0.04,
         "trailingAnnualDividendYield": 0.08181818,
         "trailingAnnualDividendRate": 0.036,
@@ -7792,8 +7792,8 @@
         "beta": 0.926,
         "fiftyTwoWeekHigh": 0.575,
         "fiftyTwoWeekLow": 0.41,
-        "fiftyDayAverage": 0.436,
-        "twoHundredDayAverage": 0.478625,
+        "fiftyDayAverage": 0.4358,
+        "twoHundredDayAverage": 0.47835,
         "sharesOutstanding": 1272893814,
         "floatShares": 893130338,
         "currency": "USD",
@@ -7805,7 +7805,7 @@
     {
       "ticker": "DHLU",
       "name": "Daiwa House Logistics Trust",
-      "fetched_at": "2026-12-31T18:19:16.318Z",
+      "fetched_at": "2027-01-01T18:39:20.985Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/DHLU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/DHLU.SI/"
@@ -8080,8 +8080,8 @@
         "beta": 0.779,
         "fiftyTwoWeekHigh": 0.57,
         "fiftyTwoWeekLow": 0.38,
-        "fiftyDayAverage": 0.4162,
-        "twoHundredDayAverage": 0.450275,
+        "fiftyDayAverage": 0.4168,
+        "twoHundredDayAverage": 0.4499,
         "sharesOutstanding": 702060754,
         "floatShares": 619706861,
         "currency": "SGD",
@@ -8093,7 +8093,7 @@
     {
       "ticker": "UIBU",
       "name": "UI Boustead REIT",
-      "fetched_at": "2026-12-31T18:19:16.326Z",
+      "fetched_at": "2027-01-01T18:39:21.039Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/UIBU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/UIBU.SI/"
@@ -8368,8 +8368,8 @@
         "beta": null,
         "fiftyTwoWeekHigh": 0.855,
         "fiftyTwoWeekLow": 0.71,
-        "fiftyDayAverage": 0.7486,
-        "twoHundredDayAverage": 0.79285,
+        "fiftyDayAverage": 0.7481,
+        "twoHundredDayAverage": 0.79235,
         "sharesOutstanding": 1368908143,
         "floatShares": 1093244749,
         "currency": "SGD",
@@ -8381,7 +8381,7 @@
     {
       "ticker": "M1GU",
       "name": "Alpha Integrated REIT",
-      "fetched_at": "2026-12-31T18:19:16.398Z",
+      "fetched_at": "2027-01-01T18:39:21.100Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/M1GU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/M1GU.SI/"
@@ -8656,8 +8656,8 @@
         "beta": 0.187,
         "fiftyTwoWeekHigh": 0.525,
         "fiftyTwoWeekLow": 0.445,
-        "fiftyDayAverage": 0.4798,
-        "twoHundredDayAverage": 0.483275,
+        "fiftyDayAverage": 0.4805,
+        "twoHundredDayAverage": 0.483375,
         "sharesOutstanding": 1125055242,
         "floatShares": 418610554,
         "currency": "SGD",
@@ -8669,7 +8669,7 @@
     {
       "ticker": "D5IU",
       "name": "Landmark REIT",
-      "fetched_at": "2026-12-31T18:19:16.455Z",
+      "fetched_at": "2027-01-01T18:39:21.130Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/D5IU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/D5IU.SI/"
@@ -8944,7 +8944,7 @@
         "beta": 0.171,
         "fiftyTwoWeekHigh": 0.011,
         "fiftyTwoWeekLow": 0.006,
-        "fiftyDayAverage": 0.00642,
+        "fiftyDayAverage": 0.0064,
         "twoHundredDayAverage": 0.006915,
         "sharesOutstanding": 17347650758,
         "floatShares": 9004029353,
@@ -8957,7 +8957,7 @@
     {
       "ticker": "AW9U",
       "name": "First REIT",
-      "fetched_at": "2026-12-31T18:19:16.490Z",
+      "fetched_at": "2027-01-01T18:39:21.148Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/AW9U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/AW9U.SI/"
@@ -9216,7 +9216,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.120299995,
+        "dividendYield_trailing": 0.12109999,
         "dividendRate_trailing": 0.02,
         "trailingAnnualDividendYield": 0.13071895,
         "trailingAnnualDividendRate": 0.02,
@@ -9232,8 +9232,8 @@
         "beta": 0.367,
         "fiftyTwoWeekHigh": 0.28,
         "fiftyTwoWeekLow": 0.147,
-        "fiftyDayAverage": 0.16184,
-        "twoHundredDayAverage": 0.209675,
+        "fiftyDayAverage": 0.16138,
+        "twoHundredDayAverage": 0.20916,
         "sharesOutstanding": 2127165092,
         "floatShares": 1373666286,
         "currency": "SGD",
@@ -9245,7 +9245,7 @@
     {
       "ticker": "BMGU",
       "name": "BHG Retail REIT",
-      "fetched_at": "2026-12-31T18:19:16.553Z",
+      "fetched_at": "2027-01-01T18:39:21.179Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/BMGU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/BMGU.SI/"
@@ -9520,8 +9520,8 @@
         "beta": -0.084,
         "fiftyTwoWeekHigh": 0.49,
         "fiftyTwoWeekLow": 0.35,
-        "fiftyDayAverage": 0.4445,
-        "twoHundredDayAverage": 0.44985,
+        "fiftyDayAverage": 0.4443,
+        "twoHundredDayAverage": 0.4498,
         "sharesOutstanding": 519602601,
         "floatShares": 122356114,
         "currency": "SGD",
@@ -9533,7 +9533,7 @@
     {
       "ticker": "UD1U",
       "name": "IREIT Global",
-      "fetched_at": "2026-12-31T18:19:16.647Z",
+      "fetched_at": "2027-01-01T18:39:21.230Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/UD1U.SI",
         "quote_summary": "https://finance.yahoo.com/quote/UD1U.SI/"
@@ -9808,8 +9808,8 @@
         "beta": 0.628,
         "fiftyTwoWeekHigh": 0.31,
         "fiftyTwoWeekLow": 0.157,
-        "fiftyDayAverage": 0.16158,
-        "twoHundredDayAverage": 0.19517,
+        "fiftyDayAverage": 0.1615,
+        "twoHundredDayAverage": 0.194715,
         "sharesOutstanding": 1344837568,
         "floatShares": 1045543967,
         "currency": "SGD",
@@ -9821,7 +9821,7 @@
     {
       "ticker": "MXNU",
       "name": "Elite UK REIT",
-      "fetched_at": "2026-12-31T18:19:16.650Z",
+      "fetched_at": "2027-01-01T18:39:21.284Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/MXNU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/MXNU.SI/"
@@ -10084,7 +10084,7 @@
         "dividendRate_trailing": 0.03,
         "trailingAnnualDividendYield": 0.111111104,
         "trailingAnnualDividendRate": 0.03,
-        "fiveYearAvgDividendYield": 0.09519999999999999,
+        "fiveYearAvgDividendYield": 0.0953,
         "exDividendDate": 1782172800,
         "payoutRatio": 0.32689998,
         "marketCap": 180501952,
@@ -10096,8 +10096,8 @@
         "beta": 0.748,
         "fiftyTwoWeekHigh": 0.37,
         "fiftyTwoWeekLow": 0.255,
-        "fiftyDayAverage": 0.2907,
-        "twoHundredDayAverage": 0.316075,
+        "fiftyDayAverage": 0.29,
+        "twoHundredDayAverage": 0.3157,
         "sharesOutstanding": 668525676,
         "floatShares": 587644834,
         "currency": "GBP",
@@ -10109,7 +10109,7 @@
     {
       "ticker": "BTOU",
       "name": "Manulife US REIT",
-      "fetched_at": "2026-12-31T18:19:16.667Z",
+      "fetched_at": "2027-01-01T18:39:21.300Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/BTOU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/BTOU.SI/"
@@ -10384,8 +10384,8 @@
         "beta": 1.212,
         "fiftyTwoWeekHigh": 0.075,
         "fiftyTwoWeekLow": 0.03,
-        "fiftyDayAverage": 0.03316,
-        "twoHundredDayAverage": 0.045665,
+        "fiftyDayAverage": 0.0332,
+        "twoHundredDayAverage": 0.045535,
         "sharesOutstanding": 1776565421,
         "floatShares": 1489756699,
         "currency": "USD",
@@ -10397,7 +10397,7 @@
     {
       "ticker": "OXMU",
       "name": "Prime US REIT",
-      "fetched_at": "2026-12-31T18:19:16.739Z",
+      "fetched_at": "2027-01-01T18:39:21.318Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/OXMU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/OXMU.SI/"
@@ -10656,7 +10656,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.081099994,
+        "dividendYield_trailing": 0.081999995,
         "dividendRate_trailing": 0.01,
         "trailingAnnualDividendYield": 0.10869565,
         "trailingAnnualDividendRate": 0.01,
@@ -10672,8 +10672,8 @@
         "beta": 1.743,
         "fiftyTwoWeekHigh": 0.23,
         "fiftyTwoWeekLow": 0.089,
-        "fiftyDayAverage": 0.10174,
-        "twoHundredDayAverage": 0.142325,
+        "fiftyDayAverage": 0.10142,
+        "twoHundredDayAverage": 0.141905,
         "sharesOutstanding": 1437458171,
         "floatShares": 1066191475,
         "currency": "USD",
@@ -10685,7 +10685,7 @@
     {
       "ticker": "ODBU",
       "name": "United Hampshire US REIT",
-      "fetched_at": "2026-12-31T18:19:16.827Z",
+      "fetched_at": "2027-01-01T18:39:21.382Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/ODBU.SI",
         "quote_summary": "https://finance.yahoo.com/quote/ODBU.SI/"
@@ -10944,7 +10944,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.1014,
+        "dividendYield_trailing": 0.1025,
         "dividendRate_trailing": 0.04,
         "trailingAnnualDividendYield": 0.102272734,
         "trailingAnnualDividendRate": 0.045,
@@ -10960,8 +10960,8 @@
         "beta": 0.583,
         "fiftyTwoWeekHigh": 0.57,
         "fiftyTwoWeekLow": 0.415,
-        "fiftyDayAverage": 0.4327,
-        "twoHundredDayAverage": 0.48745,
+        "fiftyDayAverage": 0.433,
+        "twoHundredDayAverage": 0.487025,
         "sharesOutstanding": 610262404,
         "floatShares": 513498925,
         "currency": "USD",
@@ -10973,7 +10973,7 @@
     {
       "ticker": "XZL",
       "name": "Acrophyte Hospitality Trust",
-      "fetched_at": "2026-12-31T18:19:16.828Z",
+      "fetched_at": "2027-01-01T18:39:21.413Z",
       "sources": {
         "chart": "https://query1.finance.yahoo.com/v8/finance/chart/XZL.SI",
         "quote_summary": "https://finance.yahoo.com/quote/XZL.SI/"
@@ -11232,7 +11232,7 @@
         ]
       },
       "summary": {
-        "dividendYield_trailing": 0.0207,
+        "dividendYield_trailing": 0.0214,
         "dividendRate_trailing": 0,
         "trailingAnnualDividendYield": 0.020000001,
         "trailingAnnualDividendRate": 0.004,
@@ -11248,8 +11248,8 @@
         "beta": 0.845,
         "fiftyTwoWeekHigh": 0.26,
         "fiftyTwoWeekLow": 0.154,
-        "fiftyDayAverage": 0.19598,
-        "twoHundredDayAverage": 0.21461,
+        "fiftyDayAverage": 0.19524,
+        "twoHundredDayAverage": 0.21435,
         "sharesOutstanding": 580102394,
         "floatShares": 405927074,
         "currency": "USD",
